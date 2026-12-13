@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&display=swap');
+
+:root {
+  /* --- COLOR: MERAH --- */
+  --color-merah-logo: #D43828;
+  --color-merah-hero: #C0301F;
+  --color-merah-tombol: #B92F1F;
+  --color-merah-tua: #A82A1B;
+
+  /* --- COLOR: KREM --- */
+  --color-krem-latar: #FCF0E4;
+  --color-krem-kartu: #FFF8F0;
+  --color-krem-redup: #EBD9C8;
+
+  /* --- COLOR: HIJAU --- */
+  --color-hijau-ready: #2F6B3F;
+  --color-hijau-latar: #E3F0DD;
+  --color-hijau-titik: #6FCF86;
+
+  /* --- COLOR: HABIS --- */
+  --color-habis-latar: #F8DAD3;
+
+  /* --- COLOR: AKSEN & NETRAL --- */
+  --color-peach: #F7D9C2;
+  --color-mustard: #F0B13B;
+  --color-tinta: #2A1410;
+  --color-muted: #6B4A40;
+  --color-pinggir-kartu: #E5CDB8;
+  --color-nonaktif: #E5D6C8;
+  --color-garis-input: #8A6A5C;
+  --color-overlay: rgba(42, 20, 16, 0.58);
+
+  /* --- EFFECT STYLES (SHADOWS) --- */
+  --shadow-retro: 10px 10px 0px 0px #2A1410;
+  --shadow-retro-popup: 8px 8px 0px 0px #2A1410;
+
+  /* --- FONT FAMILIES --- */
+  --font-judul: 'Bagel Fat One', cursive, sans-serif;
+  --font-utama: 'DM Sans', sans-serif;
+}
+
+/* --- JUDUL --- */
+.text-h1 {
+  font-family: var(--font-judul);
+  font-size: 76px;
+  font-weight: 400;
+  line-height: 102%;
+  letter-spacing: 0%;
+}
+
+.text-h2 {
+  font-family: var(--font-judul);
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 110%;
+  letter-spacing: 0%;
+}
+
+.text-h3 {
+  font-family: var(--font-judul);
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 110%;
+  letter-spacing: 0%;
+}
+
+/* --- BODY --- */
+.text-body-besar {
+  font-family: var(--font-utama);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 155%;
+  letter-spacing: 0%;
+}
+
+.text-body-normal {
+  font-family: var(--font-utama);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 155%;
+  letter-spacing: 0%;
+}
+
+.text-body-sedang {
+  font-family: var(--font-utama);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 155%;
+  letter-spacing: 0%;
+}
+
+.text-body-kecil {
+  font-family: var(--font-utama);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 155%;
+  letter-spacing: 0%;
+}
+
+/* --- LABEL --- */
+.text-label-tebal {
+  font-family: var(--font-utama);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 140%;
+  letter-spacing: 0%;
+}
+
+.text-label-judul-kartu {
+  font-family: var(--font-utama);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 125%;
+  letter-spacing: 0%;
+}
+
+.text-label-judul-kecil {
+  font-family: var(--font-utama);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 150%;
+  letter-spacing: 0%;
+}
+
+.text-label-menu {
+  font-family: var(--font-utama);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 155%;
+  letter-spacing: 0%;
+}
+
+/* --- TOMBOL & KAPITAL --- */
+.text-tombol {
+  font-family: var(--font-utama);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 0%;
+}
+
+.text-kapital {
+  font-family: var(--font-utama);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 130%;
+  letter-spacing: 4%;
+  text-transform: uppercase;
+}
+
+.shadow-retro {
+  box-shadow: var(--shadow-retro);
+}
+
+.shadow-retro-popup {
+  box-shadow: var(--shadow-retro-popup);
+}
