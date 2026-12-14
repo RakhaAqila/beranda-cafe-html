@@ -1,0 +1,271 @@
+/* Bar keranjang di bawah layar (khusus HP) */
+.bar-keranjang { display: none; }
+
+@media (max-width: 600px) {
+  body { counter-reset: item harga; }
+  .icon-btn.icon-btn--cart, .icon-btn.cart-tamu,
+  body:has(.is-login:checked) .icon-btn.icon-btn--cart { display: none; }
+
+  .bar-keranjang {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    z-index: 120;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: var(--color-merah-tombol);
+    color: var(--color-krem-kartu);
+    box-shadow: 0 8px 20px rgba(42, 20, 16, 0.25);
+  }
+  .bar-keranjang small { display: block; font-size: 12px; }
+  .bar-keranjang small::after { content: counter(item) " item"; }
+  .bar-keranjang strong { font-size: 18px; }
+  .bar-keranjang strong::after { content: "Rp " counter(harga) ".000"; }
+  .bar-keranjang > span:last-child { font-size: 15px; font-weight: 700; white-space: nowrap; }
+
+  /* Total harga per jumlah menu */
+  #q-p1-1:checked, #q-p1-1b:checked, body:has(#ok-p1:checked):has(#q-p1-d:checked) #q-p1-d { counter-increment: item 1 harga 10; }
+  #q-p1-2:checked { counter-increment: item 2 harga 20; }
+  #q-p1-3:checked { counter-increment: item 3 harga 30; }
+  #q-p1-4:checked { counter-increment: item 4 harga 40; }
+  #q-p1-5:checked { counter-increment: item 5 harga 50; }
+  #q-p1-6:checked { counter-increment: item 6 harga 60; }
+  #q-p1-7:checked { counter-increment: item 7 harga 70; }
+  #q-p1-8:checked { counter-increment: item 8 harga 80; }
+  #q-p1-9:checked { counter-increment: item 9 harga 90; }
+  #q-p1-10:checked { counter-increment: item 10 harga 100; }
+  #q-p2-1:checked, #q-p2-1b:checked, body:has(#ok-p2:checked):has(#q-p2-d:checked) #q-p2-d { counter-increment: item 1 harga 10; }
+  #q-p2-2:checked { counter-increment: item 2 harga 20; }
+  #q-p2-3:checked { counter-increment: item 3 harga 30; }
+  #q-p2-4:checked { counter-increment: item 4 harga 40; }
+  #q-p2-5:checked { counter-increment: item 5 harga 50; }
+  #q-p2-6:checked { counter-increment: item 6 harga 60; }
+  #q-p2-7:checked { counter-increment: item 7 harga 70; }
+  #q-p2-8:checked { counter-increment: item 8 harga 80; }
+  #q-p2-9:checked { counter-increment: item 9 harga 90; }
+  #q-p2-10:checked { counter-increment: item 10 harga 100; }
+  #q-p3-1:checked, #q-p3-1b:checked, body:has(#ok-p3:checked):has(#q-p3-d:checked) #q-p3-d { counter-increment: item 1 harga 20; }
+  #q-p3-2:checked { counter-increment: item 2 harga 40; }
+  #q-p3-3:checked { counter-increment: item 3 harga 60; }
+  #q-p3-4:checked { counter-increment: item 4 harga 80; }
+  #q-p3-5:checked { counter-increment: item 5 harga 100; }
+  #q-p3-6:checked { counter-increment: item 6 harga 120; }
+  #q-p3-7:checked { counter-increment: item 7 harga 140; }
+  #q-p3-8:checked { counter-increment: item 8 harga 160; }
+  #q-p3-9:checked { counter-increment: item 9 harga 180; }
+  #q-p3-10:checked { counter-increment: item 10 harga 200; }
+  #q-p4-1:checked, #q-p4-1b:checked, body:has(#ok-p4:checked):has(#q-p4-d:checked) #q-p4-d { counter-increment: item 1 harga 10; }
+  #q-p4-2:checked { counter-increment: item 2 harga 20; }
+  #q-p4-3:checked { counter-increment: item 3 harga 30; }
+  #q-p4-4:checked { counter-increment: item 4 harga 40; }
+  #q-p4-5:checked { counter-increment: item 5 harga 50; }
+  #q-p4-6:checked { counter-increment: item 6 harga 60; }
+  #q-p4-7:checked { counter-increment: item 7 harga 70; }
+  #q-p4-8:checked { counter-increment: item 8 harga 80; }
+  #q-p4-9:checked { counter-increment: item 9 harga 90; }
+  #q-p4-10:checked { counter-increment: item 10 harga 100; }
+  #q-p5-1:checked, #q-p5-1b:checked, body:has(#ok-p5:checked):has(#q-p5-d:checked) #q-p5-d { counter-increment: item 1 harga 20; }
+  #q-p5-2:checked { counter-increment: item 2 harga 40; }
+  #q-p5-3:checked { counter-increment: item 3 harga 60; }
+  #q-p5-4:checked { counter-increment: item 4 harga 80; }
+  #q-p5-5:checked { counter-increment: item 5 harga 100; }
+  #q-p5-6:checked { counter-increment: item 6 harga 120; }
+  #q-p5-7:checked { counter-increment: item 7 harga 140; }
+  #q-p5-8:checked { counter-increment: item 8 harga 160; }
+  #q-p5-9:checked { counter-increment: item 9 harga 180; }
+  #q-p5-10:checked { counter-increment: item 10 harga 200; }
+  #q-p6-1:checked, #q-p6-1b:checked, body:has(#ok-p6:checked):has(#q-p6-d:checked) #q-p6-d { counter-increment: item 1 harga 9; }
+  #q-p6-2:checked { counter-increment: item 2 harga 18; }
+  #q-p6-3:checked { counter-increment: item 3 harga 27; }
+  #q-p6-4:checked { counter-increment: item 4 harga 36; }
+  #q-p6-5:checked { counter-increment: item 5 harga 45; }
+  #q-p6-6:checked { counter-increment: item 6 harga 54; }
+  #q-p6-7:checked { counter-increment: item 7 harga 63; }
+  #q-p6-8:checked { counter-increment: item 8 harga 72; }
+  #q-p6-9:checked { counter-increment: item 9 harga 81; }
+  #q-p6-10:checked { counter-increment: item 10 harga 90; }
+  #q-p7-1:checked, #q-p7-1b:checked, body:has(#ok-p7:checked):has(#q-p7-d:checked) #q-p7-d { counter-increment: item 1 harga 8; }
+  #q-p7-2:checked { counter-increment: item 2 harga 16; }
+  #q-p7-3:checked { counter-increment: item 3 harga 24; }
+  #q-p7-4:checked { counter-increment: item 4 harga 32; }
+  #q-p7-5:checked { counter-increment: item 5 harga 40; }
+  #q-p7-6:checked { counter-increment: item 6 harga 48; }
+  #q-p7-7:checked { counter-increment: item 7 harga 56; }
+  #q-p7-8:checked { counter-increment: item 8 harga 64; }
+  #q-p7-9:checked { counter-increment: item 9 harga 72; }
+  #q-p7-10:checked { counter-increment: item 10 harga 80; }
+
+  /* Bar muncul kalau keranjang ada isinya */
+  body:has(#q-p1-1:checked) .bar-keranjang,
+  body:has(#q-p1-1b:checked) .bar-keranjang,
+  body:has(#ok-p1:checked):has(#q-p1-d:checked) .bar-keranjang,
+  body:has(#q-p1-2:checked) .bar-keranjang,
+  body:has(#q-p1-3:checked) .bar-keranjang,
+  body:has(#q-p1-4:checked) .bar-keranjang,
+  body:has(#q-p1-5:checked) .bar-keranjang,
+  body:has(#q-p1-6:checked) .bar-keranjang,
+  body:has(#q-p1-7:checked) .bar-keranjang,
+  body:has(#q-p1-8:checked) .bar-keranjang,
+  body:has(#q-p1-9:checked) .bar-keranjang,
+  body:has(#q-p1-10:checked) .bar-keranjang,
+  body:has(#q-p2-1:checked) .bar-keranjang,
+  body:has(#q-p2-1b:checked) .bar-keranjang,
+  body:has(#ok-p2:checked):has(#q-p2-d:checked) .bar-keranjang,
+  body:has(#q-p2-2:checked) .bar-keranjang,
+  body:has(#q-p2-3:checked) .bar-keranjang,
+  body:has(#q-p2-4:checked) .bar-keranjang,
+  body:has(#q-p2-5:checked) .bar-keranjang,
+  body:has(#q-p2-6:checked) .bar-keranjang,
+  body:has(#q-p2-7:checked) .bar-keranjang,
+  body:has(#q-p2-8:checked) .bar-keranjang,
+  body:has(#q-p2-9:checked) .bar-keranjang,
+  body:has(#q-p2-10:checked) .bar-keranjang,
+  body:has(#q-p3-1:checked) .bar-keranjang,
+  body:has(#q-p3-1b:checked) .bar-keranjang,
+  body:has(#ok-p3:checked):has(#q-p3-d:checked) .bar-keranjang,
+  body:has(#q-p3-2:checked) .bar-keranjang,
+  body:has(#q-p3-3:checked) .bar-keranjang,
+  body:has(#q-p3-4:checked) .bar-keranjang,
+  body:has(#q-p3-5:checked) .bar-keranjang,
+  body:has(#q-p3-6:checked) .bar-keranjang,
+  body:has(#q-p3-7:checked) .bar-keranjang,
+  body:has(#q-p3-8:checked) .bar-keranjang,
+  body:has(#q-p3-9:checked) .bar-keranjang,
+  body:has(#q-p3-10:checked) .bar-keranjang,
+  body:has(#q-p4-1:checked) .bar-keranjang,
+  body:has(#q-p4-1b:checked) .bar-keranjang,
+  body:has(#ok-p4:checked):has(#q-p4-d:checked) .bar-keranjang,
+  body:has(#q-p4-2:checked) .bar-keranjang,
+  body:has(#q-p4-3:checked) .bar-keranjang,
+  body:has(#q-p4-4:checked) .bar-keranjang,
+  body:has(#q-p4-5:checked) .bar-keranjang,
+  body:has(#q-p4-6:checked) .bar-keranjang,
+  body:has(#q-p4-7:checked) .bar-keranjang,
+  body:has(#q-p4-8:checked) .bar-keranjang,
+  body:has(#q-p4-9:checked) .bar-keranjang,
+  body:has(#q-p4-10:checked) .bar-keranjang,
+  body:has(#q-p5-1:checked) .bar-keranjang,
+  body:has(#q-p5-1b:checked) .bar-keranjang,
+  body:has(#ok-p5:checked):has(#q-p5-d:checked) .bar-keranjang,
+  body:has(#q-p5-2:checked) .bar-keranjang,
+  body:has(#q-p5-3:checked) .bar-keranjang,
+  body:has(#q-p5-4:checked) .bar-keranjang,
+  body:has(#q-p5-5:checked) .bar-keranjang,
+  body:has(#q-p5-6:checked) .bar-keranjang,
+  body:has(#q-p5-7:checked) .bar-keranjang,
+  body:has(#q-p5-8:checked) .bar-keranjang,
+  body:has(#q-p5-9:checked) .bar-keranjang,
+  body:has(#q-p5-10:checked) .bar-keranjang,
+  body:has(#q-p6-1:checked) .bar-keranjang,
+  body:has(#q-p6-1b:checked) .bar-keranjang,
+  body:has(#ok-p6:checked):has(#q-p6-d:checked) .bar-keranjang,
+  body:has(#q-p6-2:checked) .bar-keranjang,
+  body:has(#q-p6-3:checked) .bar-keranjang,
+  body:has(#q-p6-4:checked) .bar-keranjang,
+  body:has(#q-p6-5:checked) .bar-keranjang,
+  body:has(#q-p6-6:checked) .bar-keranjang,
+  body:has(#q-p6-7:checked) .bar-keranjang,
+  body:has(#q-p6-8:checked) .bar-keranjang,
+  body:has(#q-p6-9:checked) .bar-keranjang,
+  body:has(#q-p6-10:checked) .bar-keranjang,
+  body:has(#q-p7-1:checked) .bar-keranjang,
+  body:has(#q-p7-1b:checked) .bar-keranjang,
+  body:has(#ok-p7:checked):has(#q-p7-d:checked) .bar-keranjang,
+  body:has(#q-p7-2:checked) .bar-keranjang,
+  body:has(#q-p7-3:checked) .bar-keranjang,
+  body:has(#q-p7-4:checked) .bar-keranjang,
+  body:has(#q-p7-5:checked) .bar-keranjang,
+  body:has(#q-p7-6:checked) .bar-keranjang,
+  body:has(#q-p7-7:checked) .bar-keranjang,
+  body:has(#q-p7-8:checked) .bar-keranjang,
+  body:has(#q-p7-9:checked) .bar-keranjang,
+  body:has(#q-p7-10:checked) .bar-keranjang { display: flex; }
+  body:has(#q-p1-1:checked),
+  body:has(#q-p1-1b:checked),
+  body:has(#ok-p1:checked):has(#q-p1-d:checked),
+  body:has(#q-p1-2:checked),
+  body:has(#q-p1-3:checked),
+  body:has(#q-p1-4:checked),
+  body:has(#q-p1-5:checked),
+  body:has(#q-p1-6:checked),
+  body:has(#q-p1-7:checked),
+  body:has(#q-p1-8:checked),
+  body:has(#q-p1-9:checked),
+  body:has(#q-p1-10:checked),
+  body:has(#q-p2-1:checked),
+  body:has(#q-p2-1b:checked),
+  body:has(#ok-p2:checked):has(#q-p2-d:checked),
+  body:has(#q-p2-2:checked),
+  body:has(#q-p2-3:checked),
+  body:has(#q-p2-4:checked),
+  body:has(#q-p2-5:checked),
+  body:has(#q-p2-6:checked),
+  body:has(#q-p2-7:checked),
+  body:has(#q-p2-8:checked),
+  body:has(#q-p2-9:checked),
+  body:has(#q-p2-10:checked),
+  body:has(#q-p3-1:checked),
+  body:has(#q-p3-1b:checked),
+  body:has(#ok-p3:checked):has(#q-p3-d:checked),
+  body:has(#q-p3-2:checked),
+  body:has(#q-p3-3:checked),
+  body:has(#q-p3-4:checked),
+  body:has(#q-p3-5:checked),
+  body:has(#q-p3-6:checked),
+  body:has(#q-p3-7:checked),
+  body:has(#q-p3-8:checked),
+  body:has(#q-p3-9:checked),
+  body:has(#q-p3-10:checked),
+  body:has(#q-p4-1:checked),
+  body:has(#q-p4-1b:checked),
+  body:has(#ok-p4:checked):has(#q-p4-d:checked),
+  body:has(#q-p4-2:checked),
+  body:has(#q-p4-3:checked),
+  body:has(#q-p4-4:checked),
+  body:has(#q-p4-5:checked),
+  body:has(#q-p4-6:checked),
+  body:has(#q-p4-7:checked),
+  body:has(#q-p4-8:checked),
+  body:has(#q-p4-9:checked),
+  body:has(#q-p4-10:checked),
+  body:has(#q-p5-1:checked),
+  body:has(#q-p5-1b:checked),
+  body:has(#ok-p5:checked):has(#q-p5-d:checked),
+  body:has(#q-p5-2:checked),
+  body:has(#q-p5-3:checked),
+  body:has(#q-p5-4:checked),
+  body:has(#q-p5-5:checked),
+  body:has(#q-p5-6:checked),
+  body:has(#q-p5-7:checked),
+  body:has(#q-p5-8:checked),
+  body:has(#q-p5-9:checked),
+  body:has(#q-p5-10:checked),
+  body:has(#q-p6-1:checked),
+  body:has(#q-p6-1b:checked),
+  body:has(#ok-p6:checked):has(#q-p6-d:checked),
+  body:has(#q-p6-2:checked),
+  body:has(#q-p6-3:checked),
+  body:has(#q-p6-4:checked),
+  body:has(#q-p6-5:checked),
+  body:has(#q-p6-6:checked),
+  body:has(#q-p6-7:checked),
+  body:has(#q-p6-8:checked),
+  body:has(#q-p6-9:checked),
+  body:has(#q-p6-10:checked),
+  body:has(#q-p7-1:checked),
+  body:has(#q-p7-1b:checked),
+  body:has(#ok-p7:checked):has(#q-p7-d:checked),
+  body:has(#q-p7-2:checked),
+  body:has(#q-p7-3:checked),
+  body:has(#q-p7-4:checked),
+  body:has(#q-p7-5:checked),
+  body:has(#q-p7-6:checked),
+  body:has(#q-p7-7:checked),
+  body:has(#q-p7-8:checked),
+  body:has(#q-p7-9:checked),
+  body:has(#q-p7-10:checked) { padding-bottom: 90px; }
+}

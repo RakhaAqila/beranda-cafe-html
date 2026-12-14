@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keranjang Saya - Beranda Cafe</title>
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/keranjang.css">
+  <link rel="icon" type="image/png" href="../assets/img/logo-beranda.png">
+</head>
+<body class="hal-keranjang">
+
+  <!-- Buka index.html#kosong untuk melihat keranjang kosong -->
+  <span id="kosong"></span>
+
+  <!-- Jumlah tiap item -->
+  <input class="pilih" type="radio" name="jml-p1" id="p1-0">
+  <input class="pilih" type="radio" name="jml-p1" id="p1-1">
+  <input class="pilih" type="radio" name="jml-p1" id="p1-2" checked>
+  <input class="pilih" type="radio" name="jml-p1" id="p1-3">
+  <input class="pilih" type="radio" name="jml-p1" id="p1-4">
+  <input class="pilih" type="radio" name="jml-p1" id="p1-5">
+  <input class="pilih" type="radio" name="jml-p1" id="p1-6">
+  <input class="pilih" type="radio" name="jml-p1" id="p1-7">
+  <input class="pilih" type="radio" name="jml-p1" id="p1-8">
+  <input class="pilih" type="radio" name="jml-p1" id="p1-9">
+  <input class="pilih" type="radio" name="jml-p1" id="p1-10">
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="../index.html" class="header__logo"><img src="../assets/img/logo-beranda.png" alt="Beranda Cafe" width="76"></a>
+      <form class="search" role="search">
+        <svg class="search__icon" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.500"/><path d="M16 16l5 5"/></svg>
+        <input class="search__input" type="search" placeholder="Cari menu favoritmu..." aria-label="Cari menu">
+      </form>
+      <span class="open-status"><span class="open-status__dot"></span>Buka&nbsp; (17.00)</span>
+      <a href="index.html" class="icon-btn icon-btn--cart" aria-label="Keranjang" aria-current="page">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l2.5-3.5h11L20 7v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 7h16M15.5 10.5a3.5 3.5 0 0 1-7 0"/></svg>  <span class="cart-badge"></span>
+      </a>
+      <div class="profil">
+        <input class="profil__cek" type="checkbox" id="profil-buka" aria-label="Buka menu profil">
+        <label for="profil-buka" class="profil__tombol text-tombol">
+          <span class="profil__avatar">[N]</span>
+          <span class="profil__nama">[Nama]</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
+        </label>
+        <label for="profil-buka" class="profil__luar" aria-hidden="true"></label>
+        <div class="profil__menu shadow-retro-popup">
+          <div class="profil__info">
+            <span class="profil__avatar">[N]</span>
+            <p><strong>[Nama Lengkap]</strong><span>[email@contoh.com]</span></p>
+          </div>
+          <a href="#" class="profil__item"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Riwayat Pembelian</a>
+          <a href="index.html" class="profil__item"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l2.5-3.5h11L20 7v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 7h16M15.5 10.5a3.5 3.5 0 0 1-7 0"/></svg> Keranjang Saya</a>
+          <a href="../index.html" class="profil__item profil__keluar"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H5v16h4M10 12h10M16 8l4 4-4 4"/></svg> Keluar</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container keranjang">
+    <a href="../index.html" class="kembali"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Lanjut belanja</a>
+    <div class="keranjang__judul">
+      <h1 class="text-h2">Keranjang Saya</h1>
+    </div>
+
+    <!-- Keranjang berisi -->
+    <div class="keranjang__isi">
+      <section aria-label="Daftar pesanan">
+        <article class="item item--p1">
+          <img class="item__foto" src="../assets/img/strawberry-milk.png" alt="Strawberry Milk">
+          <div class="item__info">
+            <h2 class="text-label-judul-kartu">Strawberry Milk</h2>
+            <p>Rp 10.000 / porsi</p>
+          </div>
+          <div class="item__varian item__varian--1">
+            <div class="jumlah"><span class="jumlah__btn jumlah__btn--mati">&minus;</span><span>1</span><label for="p1-2" class="jumlah__btn jumlah__btn--plus" aria-label="Tambah">+</label></div>
+            <p class="item__subtotal"><span>Subtotal</span><strong>Rp 10.000</strong></p>
+          </div>
+          <div class="item__varian item__varian--2">
+            <div class="jumlah"><label for="p1-1" class="jumlah__btn" aria-label="Kurangi">&minus;</label><span>2</span><label for="p1-3" class="jumlah__btn jumlah__btn--plus" aria-label="Tambah">+</label></div>
+            <p class="item__subtotal"><span>Subtotal</span><strong>Rp 20.000</strong></p>
+          </div>
+          <div class="item__varian item__varian--3">
+            <div class="jumlah"><label for="p1-2" class="jumlah__btn" aria-label="Kurangi">&minus;</label><span>3</span><label for="p1-4" class="jumlah__btn jumlah__btn--plus" aria-label="Tambah">+</label></div>
+            <p class="item__subtotal"><span>Subtotal</span><strong>Rp 30.000</strong></p>
+          </div>
+          <div class="item__varian item__varian--4">
+            <div class="jumlah"><label for="p1-3" class="jumlah__btn" aria-label="Kurangi">&minus;</label><span>4</span><label for="p1-5" class="jumlah__btn jumlah__btn--plus" aria-label="Tambah">+</label></div>
+            <p class="item__subtotal"><span>Subtotal</span><strong>Rp 40.000</strong></p>
+          </div>
+          <div class="item__varian item__varian--5">
+            <div class="jumlah"><label for="p1-4" class="jumlah__btn" aria-label="Kurangi">&minus;</label><span>5</span><label for="p1-6" class="jumlah__btn jumlah__btn--plus" aria-label="Tambah">+</label></div>
+            <p class="item__subtotal"><span>Subtotal</span><strong>Rp 50.000</strong></p>
+          </div>
+          <div class="item__varian item__varian--6">
+            <div class="jumlah"><label for="p1-5" class="jumlah__btn" aria-label="Kurangi">&minus;</label><span>6</span><label for="p1-7" class="jumlah__btn jumlah__btn--plus" aria-label="Tambah">+</label></div>
+            <p class="item__subtotal"><span>Subtotal</span><strong>Rp 60.000</strong></p>
+          </div>
+          <div class="item__varian item__varian--7">
+            <div class="jumlah"><label for="p1-6" class="jumlah__btn" aria-label="Kurangi">&minus;</label><span>7</span><label for="p1-8" class="jumlah__btn jumlah__btn--plus" aria-label="Tambah">+</label></div>
+            <p class="item__subtotal"><span>Subtotal</span><strong>Rp 70.000</strong></p>
+          </div>
+          <div class="item__varian item__varian--8">
+            <div class="jumlah"><label for="p1-7" class="jumlah__btn" aria-label="Kurangi">&minus;</label><span>8</span><label for="p1-9" class="jumlah__btn jumlah__btn--plus" aria-label="Tambah">+</label></div>
+            <p class="item__subtotal"><span>Subtotal</span><strong>Rp 80.000</strong></p>
+          </div>
+          <div class="item__varian item__varian--9">
+            <div class="jumlah"><label for="p1-8" class="jumlah__btn" aria-label="Kurangi">&minus;</label><span>9</span><label for="p1-10" class="jumlah__btn jumlah__btn--plus" aria-label="Tambah">+</label></div>
+            <p class="item__subtotal"><span>Subtotal</span><strong>Rp 90.000</strong></p>
+          </div>
+          <div class="item__varian item__varian--10">
+            <div class="jumlah"><label for="p1-9" class="jumlah__btn" aria-label="Kurangi">&minus;</label><span>10</span><span class="jumlah__btn jumlah__btn--mati">+</span></div>
+            <p class="item__subtotal"><span>Subtotal</span><strong>Rp 100.000</strong></p>
+          </div>
+          <label for="p1-0" class="item__hapus" aria-label="Hapus Strawberry Milk"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 4h4M7 7l1 13h8l1-13M10 11v5M14 11v5"/></svg></label>
+        </article>
+      </section>
+
+      <aside class="ringkasan shadow-retro">
+        <h2 class="text-h3">Ringkasan Pesanan</h2>
+        <div class="ringkasan__baris">
+          <span class="ringkasan__label"></span>
+          <strong class="uang"></strong>
+        </div>
+        <div class="ringkasan__total">
+          <span>Total</span>
+          <strong class="uang"></strong>
+        </div>
+        <a href="#" class="btn btn--primary ringkasan__bayar text-tombol">Pilih Pembayaran <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="../index.html" class="btn btn--outline ringkasan__lanjut text-tombol">Lanjut belanja</a>
+        <p class="ringkasan__catatan">Pesanan diproses setelah melakukan pembayaran.</p>
+      </aside>
+    </div>
+
+    <!-- Keranjang kosong -->
+    <section class="kosong">
+      <span class="kosong__ikon"><svg width="96" height="96" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></span>
+      <h2 class="text-h3">Keranjangmu masih kosong</h2>
+      <p>Pilih menu favoritmu dulu, lalu kembali ke sini untuk membayar.</p>
+      <a href="../index.html#menu" class="btn btn--primary text-tombol">Lihat Menu</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img src="../assets/img/logo-beranda.png" alt="Beranda Cafe" width="62">
+      <p class="footer__info text-body-kecil">SFD Tower A Lt. 1, UNJ Kampus A · 07.00 - 17.00 · @berandacafe.unj</p>
+    </div>
+  </footer>
+</body>
+</html>
