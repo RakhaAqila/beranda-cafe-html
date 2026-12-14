@@ -1,0 +1,21 @@
+:root {
+    --color-utama-gelap: #93271a;
+    --color-putih: #fff;
+    --color-hitam: #000;
+    --color-proses-latar: #ffecc2;
+    --color-proses-teks: #7d4b08;
+    --color-garis: #e8c4ac;
+    --color-akun: #e6bcb2;
+    --color-bantuan-tombol: #9b2a1c;
+    --color-bantuan-garis: #b4493a;
+    --color-teks-pudar: #e3b4ad;
+    --color-gradasi-atas: #bf2f1f;
+    --color-gradasi-bawah: #912519;
+
+    --radius-kecil: 10px;
+    --radius-sedang: 20px;
+    --radius-besar: 32px;
+
+    --bayangan-bantuan: 0 0 5px rgba(70, 10, 0, .45);
+    --bayangan-tombol: 0 3px 5px rgba(50, 5, 0, .4);
+}
