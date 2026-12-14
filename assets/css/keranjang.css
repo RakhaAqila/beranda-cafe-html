@@ -176,3 +176,4 @@ body:has(#p1-0:checked) .keranjang__isi, body:has(#kosong:target) .keranjang__is
 /* Keranjang tidak ada di pencarian */
 .hal-keranjang .search { display: none; }
 .hal-keranjang .header__logo { margin-right: auto; }
+.hal-keranjang .icon-btn--cart { display: none; }
