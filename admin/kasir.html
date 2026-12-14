@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kasir | Beranda</title>
+  <!-- CSS lama Anda (sesuaikan nama/lokasi file) -->
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <link rel="stylesheet" href="../assets/css/admin/admin.css">
+  <!-- CSS khusus halaman kasir -->
+  <link rel="stylesheet" href="../assets/css/admin/style-kasir.css">
+</head>
+<body class="kasir-page">
+
+  <!-- Saklar pop up -->
+  <input type="radio" name="popup" id="p-tutup" class="k-saklar" checked>
+  <input type="radio" name="popup" id="p-tunai" class="k-saklar">
+  <input type="radio" name="popup" id="p-qris" class="k-saklar">
+  <input type="radio" name="popup" id="p-batal-tunai" class="k-saklar">
+  <input type="radio" name="popup" id="p-batal-qris" class="k-saklar">
+  <input type="checkbox" id="buka-antrian" class="k-saklar">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="k-sidebar">
+    <img class="k-logo" src="../assets/img-admin/logo-beranda.png" alt="Beranda">
+    <nav class="k-nav">
+      <a href="beranda.html">⌂ Beranda</a>
+      <a href="kasir.html" class="aktif">▦ Kasir</a>
+      <a href="#">⚒ Manajemen Produk</a>
+      <a href="#">≡ Rekap Harian</a>
+      <a href="#">⚙ Pengaturan</a>
+    </nav>
+    <div class="k-bantuan">
+      <h3>Butuh Bantuan?</h3>
+      <p>Tim customer support kami siap melayani Anda 24/7.</p>
+      <button type="button">Hubungi Kami</button>
+    </div>
+  </aside>
+
+  <div class="k-konten">
+    <!-- ===== HEADER ===== -->
+    <header class="k-header">
+      <span class="k-status">● Buka (17.00)</span>
+      <button type="button" class="k-admin">⌄ Admin Kasir</button>
+    </header>
+
+    <main class="k-main">
+      <!-- ===== DAFTAR MENU ===== -->
+      <section class="k-panel">
+        <input type="search" id="cari" class="k-cari" placeholder="Cari menu" aria-label="Cari menu">
+
+        <div class="k-kategori">
+          <button type="button" class="aktif" data-kategori="Semua">Semua</button>
+          <button type="button" data-kategori="Makanan">Makanan</button>
+          <button type="button" data-kategori="Minuman">Minuman</button>
+          <button type="button" data-kategori="Snack">Snack</button>
+        </div>
+
+        <div class="k-grid">
+          <button type="button" class="k-produk" data-nama="Jus Mangga" data-harga="10000" data-kategori="Minuman">
+            <span class="k-gambar"><small>Minuman</small><i class="k-cangkir"></i></span>
+            <span class="k-info"><strong>Jus Mangga</strong><span>Rp 10.000</span><span>Qty: 20</span></span>
+          </button>
+          <button type="button" class="k-produk" data-nama="Jus Alpucat" data-harga="5000" data-kategori="Minuman">
+            <span class="k-gambar"><small>Minuman</small><i class="k-cangkir"></i></span>
+            <span class="k-info"><strong>Jus Alpucat</strong><span>Rp 5.000</span><span>Qty: 20</span></span>
+          </button>
+          <button type="button" class="k-produk" data-nama="Thai Tea" data-harga="10000" data-kategori="Minuman">
+            <span class="k-gambar"><small>Minuman</small><i class="k-cangkir"></i></span>
+            <span class="k-info"><strong>Thai Tea</strong><span>Rp 10.000</span><span>Qty: 20</span></span>
+          </button>
+          <button type="button" class="k-produk" data-nama="Jus Naga" data-harga="10000" data-kategori="Minuman">
+            <span class="k-gambar"><small>Minuman</small><i class="k-cangkir"></i></span>
+            <span class="k-info"><strong>Jus Naga</strong><span>Rp 10.000</span><span>Qty: 20</span></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ===== PESANAN ===== -->
+      <section class="k-panel k-pesanan">
+        <div class="k-judul">
+          <h2>Pesanan</h2>
+          <button type="button" id="kosongkan" class="btn-k">Kosongkan</button>
+        </div>
+        <ul class="k-daftar">
+          <li>
+            <div>Jus Mangga<small>Rp20.000</small></div>
+            <div class="k-qty"><button type="button">-</button>2<button type="button">+</button></div>
+          </li>
+          <li>
+            <div>Jus Alpucat<small>Rp15.000</small></div>
+            <div class="k-qty"><button type="button">-</button>3<button type="button">+</button></div>
+          </li>
+        </ul>
+        <div class="k-baris"><span>Jumlah Item</span><span>5</span></div>
+        <div class="k-baris k-total"><span>Total</span><span>Rp35.000</span></div>
+        <div class="k-metode">
+          <label for="p-tunai" class="btn-k">Tunai</label>
+          <label for="p-qris" class="btn-k">Qris</label>
+        </div>
+        <button type="button" class="btn-k terang">Lainnya</button>
+        <label for="p-tunai" class="btn-k">Bayar</label>
+      </section>
+    </main>
+  </div>
+
+  <!-- ===== ANTRIAN ONLINE ===== -->
+  <aside class="k-antrian" id="antrian">
+    <label for="buka-antrian" class="k-tab">Antrian <b>3</b></label>
+    <div class="k-antrian-isi">
+      <h2>Antrian Online</h2>
+
+      <article class="k-order">
+        <input type="checkbox" id="siap01" class="k-saklar cek-siap">
+        <input type="checkbox" id="detail01" class="k-saklar cek-detail">
+        <input type="checkbox" id="selesai01" class="k-saklar cek-selesai">
+        <header><h3>A-01</h3><span class="k-label"></span></header>
+        <p>2× Jus Mangga <span>Rp20.000</span></p>
+        <p>1× Jus Alpucat <span>Rp5.000</span></p>
+        <p class="tebal">Total <span>Rp25.000</span></p>
+        <div class="k-catatan">Tunai</div>
+        <p class="k-detail">Pesanan online, pembayaran di kasir.</p>
+        <div class="k-aksi">
+          <label for="detail01" class="aksi-detail">Selengkapnya</label>
+          <label for="siap01" class="utama aksi-siap">Tandai Siap</label>
+          <label for="siap01" class="aksi-proses">← Diproses</label>
+          <label for="selesai01" class="utama aksi-selesai">Selesai</label>
+        </div>
+      </article>
+
+      <article class="k-order">
+        <input type="checkbox" id="siap02" class="k-saklar cek-siap" checked>
+        <input type="checkbox" id="detail02" class="k-saklar cek-detail">
+        <input type="checkbox" id="selesai02" class="k-saklar cek-selesai">
+        <header><h3>A-02</h3><span class="k-label"></span></header>
+        <p>2× Jus Mangga <span>Rp20.000</span></p>
+        <p>1× Jus Alpucat <span>Rp5.000</span></p>
+        <p class="tebal">Total <span>Rp25.000</span></p>
+        <div class="k-catatan">Cash bayar di kasir</div>
+        <p class="k-detail">Pesanan online, pembayaran di kasir.</p>
+        <div class="k-aksi">
+          <label for="detail02" class="aksi-detail">Selengkapnya</label>
+          <label for="siap02" class="utama aksi-siap">Tandai Siap</label>
+          <label for="siap02" class="aksi-proses">← Diproses</label>
+          <label for="selesai02" class="utama aksi-selesai">Selesai</label>
+        </div>
+      </article>
+
+      <article class="k-order">
+        <input type="checkbox" id="siap03" class="k-saklar cek-siap" checked>
+        <input type="checkbox" id="detail03" class="k-saklar cek-detail">
+        <input type="checkbox" id="selesai03" class="k-saklar cek-selesai">
+        <header><h3>A-03</h3><span class="k-label"></span></header>
+        <p>2× Jus Mangga <span>Rp20.000</span></p>
+        <p>1× Jus Alpucat <span>Rp5.000</span></p>
+        <p class="tebal">Total <span>Rp25.000</span></p>
+        <div class="k-catatan">Cash bayar di kasir</div>
+        <p class="k-detail">Pesanan online, pembayaran di kasir.</p>
+        <div class="k-aksi">
+          <label for="detail03" class="aksi-detail">Selengkapnya</label>
+          <label for="siap03" class="utama aksi-siap">Tandai Siap</label>
+          <label for="siap03" class="aksi-proses">← Diproses</label>
+          <label for="selesai03" class="utama aksi-selesai">Selesai</label>
+        </div>
+      </article>
+    </div>
+  </aside>
+
+  <!-- ===== POP UP PEMBAYARAN ===== -->
+  <div class="k-overlay" id="modalBayar">
+    <div class="k-modal" role="dialog" aria-modal="true" aria-labelledby="judulBayar">
+      <div class="k-modal-head">
+        <h2 id="judulBayar">Pembayaran - Menunggu Bayar</h2>
+        <label for="p-batal-tunai" class="k-tutup hanya-tunai">✕</label>
+        <label for="p-batal-qris" class="k-tutup hanya-qris">✕</label>
+      </div>
+      <div class="k-modal-isi">
+        <div class="k-baris garis"><span>Metode</span><b><span class="hanya-tunai">Tunai</span><span class="hanya-qris">Non-Tunai</span></b></div>
+        <div class="k-baris garis"><span>Jumlah Item</span><b>5</b></div>
+        <div class="k-baris garis"><b>Total</b><b>Rp35.000</b></div>
+
+        <div id="bagianTunai">
+          <label for="uang">UANG DITERIMA</label>
+          <input type="text" id="uang" inputmode="numeric" value="50.000" autocomplete="off">
+          <div class="k-baris besar"><span>Kurang</span><span>Rp0</span></div>
+          <div class="k-baris besar garis"><span>Kembalian</span><span>Rp15.000</span></div>
+          <div class="k-tombol">
+            <label for="p-batal-tunai" class="k-batal">Batal</label>
+            <label for="p-tutup" class="btn-k">Konfirmasi Lunas</label>
+          </div>
+        </div>
+
+        <div id="bagianQris" class="k-qris">
+          <!-- Simpan gambar QRIS toko Anda dengan nama qris.png -->
+          <img src="qris.png" alt="Kode QRIS toko (file qris.png)">
+          <p>Scan QR Code di atas menggunakan aplikasi e-wallet atau mobile banking Anda.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== POP UP KONFIRMASI BATAL ===== -->
+  <div class="k-overlay" id="modalBatal">
+    <div class="k-konfirmasi" role="alertdialog" aria-modal="true" aria-labelledby="judulBatal">
+      <h3 id="judulBatal">Batalkan Perubahan?</h3>
+      <p>Semua perubahan akan hilang. Tetap ingin keluar?</p>
+      <div class="k-tombol">
+        <label for="p-tutup" class="btn-k">Ya</label>
+        <label for="p-tunai" class="btn-k hanya-tunai">Lanjutkan</label>
+        <label for="p-qris" class="btn-k hanya-qris">Lanjutkan</label>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
