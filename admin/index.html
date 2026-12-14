@@ -9,6 +9,8 @@
   <link rel="stylesheet" href="../assets/css/admin/admin.css"> <!--tambahan-->
   <link rel="stylesheet" href="../assets/css/admin/style-beranda.css">
 </head>
+
+
 <body>
 
   <!-- Status popup antrian -->
@@ -139,7 +141,7 @@
       <p class="order__line order__line--total"><span>Total</span><span>Rp25.000</span></p>
       <p class="order__payment">Tunai</p>
       <div class="order__actions">
-        <button type="button" class="btn">Selengkapnya</button>
+        <button type="button" class="btn" popovertarget="detail-a01">Selengkapnya</button>
         <button type="button" class="btn btn--primary">Tandai Siap</button>
       </div>
     </article>
@@ -176,6 +178,34 @@
       </div>
     </article>
   </aside>
+
+  <!-- Popup detail pesanan A-01 -->
+<div class="detail" id="detail-a01" popover>
+  <div class="detail__head">
+    <h2 class="detail__code">A-01</h2>
+    <span class="badge badge--proses">Diproses</span>
+    <button type="button" class="detail__close" popovertarget="detail-a01" popovertargetaction="hide" aria-label="Tutup">✕</button>
+  </div>
+
+  <dl class="detail__section">
+    <div class="detail__info"><dt>Nama</dt><dd>Budi</dd></div>
+    <div class="detail__info"><dt>Masuk</dt><dd>17.06</dd></div>
+    <div class="detail__info"><dt>Tipe</dt><dd>Ambil sendiri</dd></div>
+    <div class="detail__info"><dt>Pembayaran</dt><dd>Tunai, bayar nanti di kasir</dd></div>
+  </dl>
+
+  <div class="detail__section">
+    <h3 class="detail__label">Pesanan</h3>
+    <p class="detail__item"><span>2x Jus Mangga</span><span class="detail__price">Rp20.000</span></p>
+    <p class="detail__item"><span>1x Jus Alpucat</span><span class="detail__price">Rp5.000</span></p>
+    <p class="detail__total"><span>Total</span><span>Rp18.000</span></p>
+  </div>
+
+  <div class="detail__section">
+    <h3 class="detail__label">Catatan Pelanggan</h3>
+    <p class="detail__note">Tidak ada catatan</p>
+  </div>
+</div>
 
 </body>
 </html>
