@@ -1065,7 +1065,7 @@ label.qty__btn:last-child { background: var(--color-peach); }
   .promo-slider:not(:has(.promo-slider__input:checked)) .promo--merah { animation-delay: -0.8s; }
   .promo-slider:not(:has(.promo-slider__input:checked)) .promo--mustard { animation-delay: 5.2s; }
   .promo-slider:not(:has(.promo-slider__input:checked)) .promo--peach { animation-delay: 11.2s; }
-  .promo-slider:hover .promo { animation-play-state: paused; }
+  .promo-slider:not(:has(.promo-slider__input:checked)):hover .promo { animation-play-state: paused; }
 }
 
 @keyframes promo-geser {
