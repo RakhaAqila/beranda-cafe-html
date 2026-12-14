@@ -20,6 +20,16 @@
   /* --- COLOR: HABIS --- */
   --color-habis-latar: #F8DAD3;
 
+  /* --- COLOR: SELESAI ---*/
+  --color-selesai-latar: #d2e4f0;
+  --color-selesai: #11507a;
+
+  /* --- COLOR: DISABLE ---*/
+  --color-disable-latar: #d4d4d45b;
+  --color-disable: #777777d2;
+  --color-disable-border: #b6b0b0;
+ 
+
   /* --- COLOR: AKSEN & NETRAL --- */
   --color-peach: #F7D9C2;
   --color-mustard: #F0B13B;

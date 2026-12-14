@@ -356,6 +356,11 @@ body {
     color: var(--color-merah-tua);
 }
 
+.badge--selesai{
+    background-color: var(--color-selesai-latar);
+    color: var(--color-selesai);
+}
+
 
 /* Popup antrian */
 .drawer-state {
@@ -492,9 +497,116 @@ body {
     color: var(--color-krem-latar);
 }
 
+.btn:disabled {
+    border-color: var(--color-disable-border);
+    background: var(--color-disable-latar);
+    color: var(--color-disable);
+    cursor: not-allowed;
+}
 
 @media (prefers-reduced-motion: reduce) {
     .drawer, .drawer-tab {
         transition: none;
     }
+}
+
+/* Popup detail pesanan */
+.detail {
+    width: min(706px, calc(100vw - 32px));
+    max-height: calc(100vh - 32px);
+    margin: auto;
+    overflow-y: auto;
+    border: 1px solid var(--color-pinggir-kartu);
+    border-radius: 24px;
+    background: var(--color-krem-kartu);
+    color: var(--color-tinta);
+    box-shadow: 0 10px 30px rgba(42, 20, 16, .2);
+}
+
+.detail::backdrop {
+    background: var(--color-overlay);
+}
+
+.detail__head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 19px 27px;
+    background: var(--color-peach);
+}
+
+.detail__code {
+    font-size: 23px;
+}
+
+.detail__close {
+    width: 32px;
+    height: 32px;
+    margin-left: auto;
+    border: 0;
+    border-radius: 50%;
+    background: var(--color-pinggir-kartu);
+    font-weight: 700;
+}
+
+.detail__section {
+    padding: 14px 27px;
+    font-size: 15px;
+}
+
+.detail__section + .detail__section {
+    border-top: 6px solid var(--color-peach);
+}
+
+.detail__info {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0;
+    color: var(--color-muted);
+}
+
+.detail__info + .detail__info {
+    border-top: 1px solid var(--color-pinggir-kartu);
+}
+
+.detail__info dd {
+    color: var(--color-tinta);
+    font-weight: 700;
+    text-align: right;
+}
+
+.detail__label {
+    margin-bottom: 9px;
+    color: var(--color-muted);
+    font-size: 13px;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.detail__item,
+.detail__total {
+    display: flex;
+    justify-content: space-between;
+}
+
+.detail__price {
+    width: 84px;
+}
+
+.detail__total {
+    margin-top: 9px;
+    padding: 9px 0;
+    border-top: 1px solid var(--color-pinggir-kartu);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.detail__note {
+    margin-bottom: 12px;
+    padding: 9px 14px;
+    border: 1px solid var(--color-pinggir-kartu);
+    border-radius: 12px;
+    background: var(--color-krem-latar);
+    color: var(--color-muted);
 }
