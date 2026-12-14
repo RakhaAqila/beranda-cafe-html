@@ -1,0 +1,38 @@
+/* =========================================================
+   Indikator alur pesanan di navbar: Pesan - Bayar - Ambil
+   ========================================================= */
+.alur { display: flex; align-items: center; margin-right: auto; list-style: none; padding: 0; }
+.header__inner .header__logo { margin-right: auto; }
+.alur li { display: flex; align-items: center; color: var(--color-muted); font-size: 14px; font-weight: 700; }
+.alur li + li::before { content: ""; width: 48px; height: 2px; margin: 0 12px; background: var(--color-pinggir-kartu); }
+.alur li > * { display: flex; align-items: center; gap: 8px; }
+.alur li > *::before {
+  content: "";
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-pinggir-kartu);
+  border-radius: 50%;
+  font-size: 12px;
+  line-height: 1;
+}
+
+/* Langkah yang sedang dibuka */
+.alur [aria-current="step"] { color: var(--color-tinta); }
+.alur [aria-current="step"]::before { border-color: var(--color-merah-tombol); background: radial-gradient(circle, var(--color-merah-tombol) 0 5px, transparent 6px); }
+
+/* Langkah yang sudah lewat */
+.alur .alur__selesai { color: var(--color-tinta); }
+.alur .alur__selesai > *::before { content: "\2713"; border-color: var(--color-tinta); background: var(--color-tinta); color: var(--color-krem-kartu); }
+.alur .alur__selesai + li::before { background: var(--color-tinta); }
+.alur a:hover span { text-decoration: underline; }
+
+/* Layar kecil: alur turun ke baris kedua navbar */
+@media (max-width: 760px) {
+  .alur { order: 2; flex-basis: 100%; justify-content: center; margin: 0; }
+  .alur li { font-size: 13px; }
+  .alur li + li::before { width: clamp(16px, 8vw, 44px); margin: 0 8px; }
+  .alur li > * { gap: 6px; }
+}

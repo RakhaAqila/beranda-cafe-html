@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembayaran - Beranda Cafe</title>
+  <link rel="icon" type="image/png" href="../assets/img/logo-beranda.png">
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/pembayaran.css">
+  <link rel="stylesheet" href="../assets/css/alur.css">
+</head>
+<body class="hal-bayar">
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="../index.html" class="header__logo"><img src="../assets/img/logo-beranda.png" alt="Beranda Cafe" width="76"></a>
+      <form class="search" role="search">
+        <svg class="search__icon" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.500"/><path d="M16 16l5 5"/></svg>
+        <input class="search__input" type="search" placeholder="Cari menu favoritmu..." aria-label="Cari menu">
+      </form>
+      <ol class="alur" aria-label="Alur pesanan">
+        <li class="alur__selesai"><a href="../keranjang/index.html"><span>Pesan</span></a></li>
+        <li><span aria-current="step">Bayar</span></li>
+        <li><span>Ambil</span></li>
+      </ol>
+      <span class="open-status"><span class="open-status__dot"></span>Buka&nbsp; (17.00)</span>
+      <a href="../keranjang/index.html" class="icon-btn icon-btn--cart" aria-label="Keranjang">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l2.5-3.5h11L20 7v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 7h16M15.5 10.5a3.5 3.5 0 0 1-7 0"/></svg>  <span class="cart-badge">2</span>
+      </a>
+      <div class="profil">
+        <input class="profil__cek" type="checkbox" id="profil-buka" aria-label="Buka menu profil">
+        <label for="profil-buka" class="profil__tombol text-tombol">
+          <span class="profil__avatar">R</span>
+          <span class="profil__nama">Rakha Anjani Sirait</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
+        </label>
+        <label for="profil-buka" class="profil__luar" aria-hidden="true"></label>
+        <div class="profil__menu shadow-retro-popup">
+          <div class="profil__info">
+            <span class="profil__avatar">R</span>
+            <p><strong>Rakha Anjani Sirait</strong><span>rakha02@gmail.com</span></p>
+          </div>
+          <a href="#" class="profil__item"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Riwayat Pembelian</a>
+          <a href="../keranjang/index.html" class="profil__item"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l2.5-3.5h11L20 7v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 7h16M15.5 10.5a3.5 3.5 0 0 1-7 0"/></svg> Keranjang Saya</a>
+          <a href="../index.html" class="profil__item profil__keluar"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H5v16h4M10 12h10M16 8l4 4-4 4"/></svg> Keluar</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container bayar">
+    <a href="../keranjang/index.html" class="bayar__kembali"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Kembali ke keranjang</a>
+    <div class="bayar__judul">
+      <h1 class="text-h2">Pembayaran</h1>
+    </div>
+
+    <div class="bayar__isi">
+      <div>
+        <h2 class="langkah"><span>1</span> Pilih metode pembayaran</h2>
+
+        <label class="metode">
+          <input type="radio" name="metode" id="metode-bank" checked>
+          <span class="metode__teks"><strong>Transfer Bank</strong><span>Transfer manual ke rekening kafe</span></span>
+          <span class="metode__logo" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24"><path d="M3 10l9-6 9 6zM5 10v8M10 10v8M14 10v8M19 10v8M3 21h18"/></svg>
+          </span>
+        </label>
+        <label class="metode">
+          <input type="radio" name="metode" id="metode-qris">
+          <span class="metode__teks"><strong>QRIS</strong><span>Pindai kode QR dengan aplikasi pembayaranmu</span></span>
+          <span class="metode__logo" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM18 14h2M14 20h1"/></svg>
+          </span>
+        </label>
+
+        <h2 class="langkah"><span>2</span> Detail pembayaran</h2>
+
+        <!-- Transfer bank -->
+        <section class="detail-bayar detail-bayar--bank" aria-label="Detail transfer bank">
+          <dl class="rekening">
+            <dt>Bank</dt><dd>BCA</dd>
+            <dt>No. rekening</dt><dd class="rekening__nomor">1234567890</dd>
+            <dt>Atas nama</dt><dd>Beranda Cafe</dd>
+          </dl>
+          <button type="button" class="btn btn--outline salin text-tombol" onclick="const b = this; b.dataset.isi = b.dataset.isi || b.innerHTML; navigator.clipboard.writeText(b.parentElement.querySelector('.rekening__nomor').textContent.trim()).then(() => { b.textContent = 'Tersalin ✓'; clearTimeout(b.jeda); b.jeda = setTimeout(() => b.innerHTML = b.dataset.isi, 2000); })"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg> Salin</button>
+          <p class="jumlah-bayar"><span>Jumlah transfer</span><strong>Rp 20.000</strong></p>
+        </section>
+
+        <!-- QRIS -->
+        <section class="detail-bayar detail-bayar--qris" aria-label="Detail pembayaran QRIS">
+          <div class="qr">
+            <img src="../assets/img/qr.webp" alt="">
+            <div class="qr__gambar" role="img" aria-label="Kode QRIS Beranda Cafe"></div>
+          </div>
+          <a href="../assets/img/qris.png" download="qris-beranda.png" class="btn btn--outline unduh text-tombol"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg> Unduh Kode QR</a>
+          <p class="qr__info">Screenshot jika kode QR tidak bisa diunduh.</p>
+          <p class="jumlah-bayar"><span>Total pembayaran</span><strong>Rp 20.000</strong></p>
+        </section>
+      </div>
+
+      <aside class="pesanan shadow-retro">
+        <p class="waktu">Bayar sebelum <time class="waktu__hitung" aria-label="Batas waktu 1 jam"></time></p>
+        <h2 class="text-h3">Ringkasan Pesanan</h2>
+        <p class="pesanan__baris"><span>Strawberry Milk &times;2</span><strong>Rp 20.000</strong></p>
+        <p class="pesanan__total"><span>Total</span><strong>Rp 20.000</strong></p>
+        <a href="../terkirim/index.html" class="btn btn--primary pesanan__konfirmasi text-tombol">Konfirmasi Pembayaran <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></a>
+        <a href="../keranjang/index.html" class="btn btn--outline pesanan__kembali text-tombol">Kembali ke keranjang</a>
+        <p class="pesanan__catatan">Pesanan mulai diproses setelah admin memverifikasi pembayaranmu.</p>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Bar bawah khusus HP -->
+  <div class="bar-bayar">
+    <p class="bar-bayar__waktu">Bayar sebelum <time class="waktu__hitung" aria-label="Batas waktu 1 jam"></time></p>
+    <p><span>Total</span><strong>Rp 20.000</strong></p>
+    <a href="../terkirim/index.html" class="btn btn--primary text-tombol">Konfirmasi <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></a>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img src="../assets/img/logo-beranda.png" alt="Beranda Cafe" width="62">
+      <p class="footer__info text-body-kecil">SFD Tower A Lt. 1, UNJ Kampus A · 07.00 - 17.00 · @berandacafe.unj</p>
+    </div>
+  </footer>
+</body>
+</html>

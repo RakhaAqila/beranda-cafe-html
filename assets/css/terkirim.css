@@ -1,0 +1,47 @@
+/* =========================================================
+   Halaman konfirmasi terkirim
+   Navbar, footer, dan tombol dasar diambil dari style.css
+   ========================================================= */
+
+/* Navbar: tanpa pencarian dan keranjang, profil tampil */
+.hal-terkirim .profil { display: block; }
+.hal-terkirim .header__logo { margin-right: auto; }
+
+.terkirim { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; min-height: 565px; padding-top: 36px; padding-bottom: 48px; }
+.terkirim svg { flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.kartu-terkirim {
+  align-self: start;
+  width: 100%;
+  max-width: 510px;
+  padding: 36px 38px 34px;
+  border: 2px solid var(--color-tinta);
+  border-radius: 28px;
+  background: var(--color-krem-kartu);
+  text-align: center;
+}
+.kartu-terkirim__centang { display: grid; place-items: center; width: 66px; height: 66px; margin: 0 auto 22px; border-radius: 50%; background: var(--color-hijau-titik); color: var(--color-tinta); }
+.kartu-terkirim__judul { font-family: var(--font-judul); font-size: 31px; font-weight: 400; line-height: 1.2; }
+.kartu-terkirim__teks { max-width: 400px; margin: 14px auto 0; color: var(--color-muted); font-size: 15px; }
+
+.kartu-terkirim__rincian { margin: 30px 0 16px; padding-top: 12px; border-top: 2px dotted var(--color-tinta); }
+.kartu-terkirim__rincian div { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 4px 0; }
+.kartu-terkirim__rincian dt { color: var(--color-muted); font-size: 15px; text-align: left; }
+.kartu-terkirim__rincian dd { font-size: 15px; font-weight: 700; text-align: right; }
+.kartu-terkirim__rincian .kartu-terkirim__status { padding: 6px 22px; border-radius: 99px; background: var(--color-mustard); font-size: 13px; }
+
+.kartu-terkirim .btn { gap: 10px; }
+.kartu-terkirim .btn + .btn { margin-top: 14px; }
+
+@media (max-width: 600px) {
+  .terkirim { padding-top: 20px; }
+  .kartu-terkirim { padding: 28px 20px 24px; border-radius: 22px; }
+  .kartu-terkirim__judul { font-size: 26px; }
+  .kartu-terkirim.shadow-retro { box-shadow: 6px 6px 0 var(--color-tinta); }
+  .kartu-terkirim__rincian .kartu-terkirim__status { padding-inline: 14px; }
+}
+
+@media (max-width: 360px) {
+  .kartu-terkirim { padding-inline: 14px; }
+  .kartu-terkirim .btn { gap: 6px; padding-inline: 8px; font-size: 14px; }
+}
