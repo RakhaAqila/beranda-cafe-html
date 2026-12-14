@@ -356,6 +356,11 @@ body {
     color: var(--color-merah-tua);
 }
 
+.badge--selesai{
+    background-color: var(--color-selesai-latar);
+    color: var(--color-selesai);
+}
+
 
 /* Popup antrian */
 .drawer-state {
@@ -490,6 +495,13 @@ body {
     border-color: var(--color-merah-tombol);
     background: var(--color-merah-tombol);
     color: var(--color-krem-latar);
+}
+
+.btn:disabled {
+    border-color: var(--color-disable-border);
+    background: var(--color-disable-latar);
+    color: var(--color-disable);
+    cursor: not-allowed;
 }
 
 @media (prefers-reduced-motion: reduce) {

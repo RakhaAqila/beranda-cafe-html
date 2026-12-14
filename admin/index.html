@@ -41,7 +41,7 @@
 
     <!-- Header -->
     <header class="header">
-      <span class="open-status">Buka&nbsp; (17.00)</span>
+      <span class="open-status">Buka&nbsp; (16.00)</span>
       <button type="button" class="user">
         <span class="user__name">Admin Kasir</span>
         <img class="user__avatar" src="../assets/img-admin/avatar.png" alt="">
@@ -66,7 +66,7 @@
         <h2 class="stat__title">Antrean Pesanan</h2>
         <img class="stat__icon" src="../assets/img-admin/icon-food.png" alt="">
         <p class="stat__value">3 Antrean</p>
-        <p class="stat__note">2 Diproses • 1 Siap</p>
+        <p class="stat__note">2 Diproses • 2 Siap</p>
       </article>
       <article class="stat">
         <h2 class="stat__title">Peringatan Stok</h2>
@@ -80,22 +80,36 @@
       <!-- Antrean pesanan -->
       <section class="panel">
         <div class="panel__head">
-          <h2 class="panel__title">Antrean Pesanan Baru</h2>
+          <h2 class="panel__title">Antrean Pesanan Langsung</h2>
         </div>
         <ul>
           <li class="row">
             <div>
-              <h3 class="row__title">A-01 • <strong>Budi</strong></h3>
-              <p class="row__detail">2× Jus Mangga, 1× Jus Alpucat • <strong>QRIS</strong></p>
+              <h3 class="row__title">PA-04 • <strong>Syana</strong></h3>
+              <p class="row__detail">1× Jus Jambu, 2× Brownies • <strong>Tunai</strong></p>
             </div>
             <span class="badge badge--proses">Diproses</span>
           </li>
           <li class="row">
             <div>
-              <h3 class="row__title">A-02 • <strong>Suisei</strong></h3>
-              <p class="row__detail">2× Jus Apple</p>
+              <h3 class="row__title">PA-03 • <strong>Tono</strong></h3>
+              <p class="row__detail">2× Jus Apel • <strong>QRIS</strong></p>
             </div>
             <span class="badge badge--siap">Siap</span>
+          </li>
+          <li class="row">
+            <div>
+              <h3 class="row__title">PA-02 • <strong>Jema</strong></h3>
+              <p class="row__detail">1× Donat Crumble Coklat • <strong>Qris</strong></p>
+            </div>
+            <span class="badge badge--selesai">Selesai</span>
+          </li>
+          <li class="row">
+            <div>
+              <h3 class="row__title">PA-01 • <strong>Lela</strong></h3>
+              <p class="row__detail">2× Brownies• <strong>Tunai</strong></p>
+            </div>
+            <span class="badge badge--selesai">Selesai</span>
           </li>
         </ul>
       </section>
@@ -133,30 +147,30 @@
 
     <article class="order">
       <div class="order__head">
-        <h3 class="order__code">A-01</h3>
+        <h3 class="order__code">AO-06</h3>
         <span class="badge badge--proses">Diproses</span>
       </div>
       <p class="order__line"><span>2× Jus Mangga</span><span>Rp20.000</span></p>
-      <p class="order__line"><span>1× Jus Alpucat</span><span>Rp5.000</span></p>
-      <p class="order__line order__line--total"><span>Total</span><span>Rp25.000</span></p>
+      <p class="order__line"><span>1× Jus Alpucat</span><span>Rp12.000</span></p>
+      <p class="order__line order__line--total"><span>Total</span><span>Rp32.000</span></p>
       <p class="order__payment">Tunai</p>
       <div class="order__actions">
-        <button type="button" class="btn" popovertarget="detail-a01">Selengkapnya</button>
+        <button type="button" class="btn" popovertarget="detail-AO06">Selengkapnya</button>
         <button type="button" class="btn btn--primary">Tandai Siap</button>
       </div>
     </article>
 
     <article class="order">
       <div class="order__head">
-        <h3 class="order__code">A-02</h3>
+        <h3 class="order__code">AO-05</h3>
         <span class="badge badge--siap">Siap</span>
       </div>
       <p class="order__line"><span>2× Jus Mangga</span><span>Rp20.000</span></p>
-      <p class="order__line"><span>1× Jus Alpucat</span><span>Rp5.000</span></p>
-      <p class="order__line order__line--total"><span>Total</span><span>Rp25.000</span></p>
-      <p class="order__payment">Cash bayar di kasir</p>
+      <p class="order__line"><span>1× Donat Almond</span><span>Rp7.000</span></p>
+      <p class="order__line order__line--total"><span>Total</span><span>Rp27.000</span></p>
+      <p class="order__payment">Tunai</p>
       <div class="order__actions">
-        <button type="button" class="btn">Selengkapnya</button>
+        <button type="button" class="btn" popovertarget="detail-AO05">Selengkapnya</button>
         <button type="button" class="btn">← Diproses</button>
         <button type="button" class="btn btn--primary">Selesai</button>
       </div>
@@ -164,41 +178,41 @@
 
     <article class="order">
       <div class="order__head">
-        <h3 class="order__code">A-03</h3>
-        <span class="badge badge--siap">Siap</span>
+        <h3 class="order__code">AO-04</h3>
+        <span class="badge badge--selesai">Selesai</span>
       </div>
       <p class="order__line"><span>2× Jus Mangga</span><span>Rp20.000</span></p>
       <p class="order__line"><span>1× Jus Alpucat</span><span>Rp5.000</span></p>
       <p class="order__line order__line--total"><span>Total</span><span>Rp25.000</span></p>
-      <p class="order__payment">Cash bayar di kasir</p>
+      <p class="order__payment">Qris</p>
       <div class="order__actions">
         <button type="button" class="btn">Selengkapnya</button>
-        <button type="button" class="btn">← Diproses</button>
-        <button type="button" class="btn btn--primary">Selesai</button>
+        <button type="button" class="btn" disabled>← Diproses</button>
+        <button type="button" class="btn btn--primary" disabled>Selesai</button>
       </div>
     </article>
   </aside>
 
-  <!-- Popup detail pesanan A-01 -->
-<div class="detail" id="detail-a01" popover>
+  <!-- Popup detail pesanan AO-06 -->
+<div class="detail" id="detail-AO06" popover>
   <div class="detail__head">
-    <h2 class="detail__code">A-01</h2>
+    <h2 class="detail__code">AO-06</h2>
     <span class="badge badge--proses">Diproses</span>
-    <button type="button" class="detail__close" popovertarget="detail-a01" popovertargetaction="hide" aria-label="Tutup">✕</button>
+    <button type="button" class="detail__close" popovertarget="detail-AO06" popovertargetaction="hide" aria-label="Tutup">✕</button>
   </div>
 
   <dl class="detail__section">
     <div class="detail__info"><dt>Nama</dt><dd>Budi</dd></div>
-    <div class="detail__info"><dt>Masuk</dt><dd>17.06</dd></div>
+    <div class="detail__info"><dt>Masuk</dt><dd>13.06</dd></div>
     <div class="detail__info"><dt>Tipe</dt><dd>Ambil sendiri</dd></div>
-    <div class="detail__info"><dt>Pembayaran</dt><dd>Tunai, bayar nanti di kasir</dd></div>
+    <div class="detail__info"><dt>Pembayaran</dt><dd>Tunai, bayar di kasir</dd></div>
   </dl>
 
   <div class="detail__section">
     <h3 class="detail__label">Pesanan</h3>
     <p class="detail__item"><span>2x Jus Mangga</span><span class="detail__price">Rp20.000</span></p>
-    <p class="detail__item"><span>1x Jus Alpucat</span><span class="detail__price">Rp5.000</span></p>
-    <p class="detail__total"><span>Total</span><span>Rp18.000</span></p>
+    <p class="detail__item"><span>1x Jus Alpucat</span><span class="detail__price">Rp12.000</span></p>
+    <p class="detail__total"><span>Total</span><span>Rp32.000</span></p>
   </div>
 
   <div class="detail__section">
@@ -207,5 +221,32 @@
   </div>
 </div>
 
+  <!-- Popup detail pesanan AO-05 -->
+<div class="detail" id="detail-AO05" popover>
+  <div class="detail__head">
+    <h2 class="detail__code">AO-05</h2>
+    <span class="badge badge--siap">Siap</span>
+    <button type="button" class="detail__close" popovertarget="detail-AO05" popovertargetaction="hide" aria-label="Tutup">✕</button>
+  </div>
+
+  <dl class="detail__section">
+    <div class="detail__info"><dt>Nama</dt><dd>Andi</dd></div>
+    <div class="detail__info"><dt>Masuk</dt><dd>12.51</dd></div>
+    <div class="detail__info"><dt>Tipe</dt><dd>Ambil sendiri</dd></div>
+    <div class="detail__info"><dt>Pembayaran</dt><dd>Tunai, bayar di kasir</dd></div>
+  </dl>
+
+  <div class="detail__section">
+    <h3 class="detail__label">Pesanan</h3>
+    <p class="detail__item"><span>2x Jus Mangga</span><span class="detail__price">Rp20.000</span></p>
+    <p class="detail__item"><span>1x Donat Almond Coklat</span><span class="detail__price">Rp7.000</span></p>
+    <p class="detail__total"><span>Total</span><span>Rp27.000</span></p>
+  </div>
+
+  <div class="detail__section">
+    <h3 class="detail__label">Catatan Pelanggan</h3>
+    <p class="detail__note">Donatnya tolong pisah plastik</p>
+  </div>
+</div>
 </body>
 </html>
