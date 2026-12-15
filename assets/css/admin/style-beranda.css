@@ -498,9 +498,9 @@ body {
 }
 
 .btn:disabled {
-    border-color: var(--color-disable-border);
-    background: var(--color-disable-latar);
-    color: var(--color-disable);
+    border-color: var(--color-nonaktif);
+    background: var(--color-nonaktif);
+    color: var(--color-muted);
     cursor: not-allowed;
 }
 
