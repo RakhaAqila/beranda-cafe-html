@@ -65,3 +65,6 @@
   .hal-keranjang .alur, .hal-bayar .alur, .hal-terkirim .alur { margin-left: 6px; }
   .hal-keranjang .alur li + li::before, .hal-bayar .alur li + li::before, .hal-terkirim .alur li + li::before { min-width: 4px; margin: 0 3px; }
 }
+
+/* keranjang kosong indikator alur disembunyikan */
+body:has(#p1-0:checked) .alur, body:has(#kosong:target) .alur { display: none; }
