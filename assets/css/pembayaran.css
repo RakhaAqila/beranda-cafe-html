@@ -193,3 +193,36 @@
 
 button.salin { cursor: pointer; }
 button.salin:not(:hover) { background: transparent; }
+
+/* Ringkasan pesanan */
+.pesanan__kepala { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.pesanan__ubah { display: none; color: var(--color-merah-tombol); font-size: 14px; font-weight: 700; text-decoration: underline; }
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .hal-bayar .bayar__isi { grid-template-columns: minmax(0, 1fr) 270px; gap: 16px; }
+  .hal-bayar .pesanan { padding: 20px 18px; }
+  .hal-bayar .pesanan h2 { font-size: 20px; }
+  .hal-bayar .pesanan__total strong { font-size: 24px; }
+  .hal-bayar .pesanan .btn { gap: 8px; padding-inline: 10px; font-size: 14px; }
+  .hal-bayar .bayar__judul h1 { font-size: 32px; }
+  .hal-bayar .langkah { font-size: 17px; }
+  .hal-bayar .salin { position: static; transform: none; margin-top: 14px; }
+  .hal-bayar .rekening, .hal-bayar .jumlah-bayar { grid-template-columns: 90px minmax(0, 1fr); }
+  .hal-bayar .rekening dd { font-size: 14px; }
+}
+
+@media (max-width: 600px) {
+  .hal-bayar .bayar__isi { gap: 20px; }
+  .hal-bayar .pesanan { order: -1; margin-top: 4px; padding: 16px 18px; border-width: 2px; border-radius: 22px; }
+  .hal-bayar .pesanan h2 { font-size: 18px; }
+  .hal-bayar .pesanan__ubah { display: inline-block; padding: 4px 0 4px 12px; }
+  .hal-bayar .pesanan__baris { margin-top: 10px; font-size: 14px; }
+  .hal-bayar .pesanan__total { display: flex; align-items: center; margin-top: 12px; padding-top: 10px; border-top: 1.5px dotted var(--color-tinta); font-size: 15px; }
+  .hal-bayar .pesanan__total strong { font-size: 19px; }
+  .hal-bayar .pesanan__catatan { display: none; }
+}
+
+/* jarak label dan jumlah transfer di hp */
+@media (max-width: 600px) {
+  html body .jumlah-bayar { display: flex; justify-content: space-between; align-items: center; gap: 16px; width: 100%; }
+}
