@@ -1,6 +1,4 @@
-/* =========================================================
-   Indikator alur pesanan di navbar: Pesan - Bayar - Ambil
-   ========================================================= */
+/* indikator alur pesanan */
 .alur { display: flex; align-items: center; margin-right: auto; list-style: none; padding: 0; }
 .header__inner .header__logo { margin-right: auto; }
 .alur li { display: flex; align-items: center; color: var(--color-muted); font-size: 14px; font-weight: 700; }
@@ -35,4 +33,35 @@
   .alur li { font-size: 13px; }
   .alur li + li::before { width: clamp(16px, 8vw, 44px); margin: 0 8px; }
   .alur li > * { gap: 6px; }
+}
+
+/* navbar satu baris di hp, tanpa profil */
+@media (max-width: 600px) {
+  .hal-keranjang .profil, .hal-bayar .profil, .hal-terkirim .profil { display: none; }
+  .hal-keranjang .alur, .hal-bayar .alur, .hal-terkirim .alur { order: 0; flex: 1; flex-basis: 0; justify-content: flex-end; margin: 0; }
+  .hal-keranjang .alur li, .hal-bayar .alur li, .hal-terkirim .alur li { font-size: 12px; }
+  .hal-keranjang .alur li + li::before, .hal-bayar .alur li + li::before, .hal-terkirim .alur li + li::before { width: clamp(8px, 4vw, 20px); margin: 0 5px; }
+  .hal-keranjang .alur li > *, .hal-bayar .alur li > *, .hal-terkirim .alur li > * { gap: 4px; }
+  .hal-keranjang .alur li > *::before, .hal-bayar .alur li > *::before, .hal-terkirim .alur li > *::before { width: 16px; height: 16px; font-size: 10px; }
+  .hal-keranjang .footer, .hal-bayar .footer { display: none; }
+}
+
+@media (max-width: 360px) {
+  .hal-keranjang .header__logo img, .hal-bayar .header__logo img, .hal-terkirim .header__logo img { width: 62px; }
+  .hal-keranjang .alur, .hal-bayar .alur, .hal-terkirim .alur { flex-wrap: nowrap; white-space: nowrap; }
+  .hal-keranjang .alur li, .hal-bayar .alur li, .hal-terkirim .alur li { font-size: 11px; }
+  .hal-keranjang .alur li + li::before, .hal-bayar .alur li + li::before, .hal-terkirim .alur li + li::before { width: 6px; margin: 0 3px; }
+  .hal-keranjang .alur li > *, .hal-bayar .alur li > *, .hal-terkirim .alur li > * { gap: 3px; }
+}
+
+/* alur melebar */
+@media (max-width: 600px) {
+  .hal-keranjang .alur, .hal-bayar .alur, .hal-terkirim .alur { margin-left: 14px; }
+  .hal-keranjang .alur li + li, .hal-bayar .alur li + li, .hal-terkirim .alur li + li { flex: 1; }
+  .hal-keranjang .alur li + li::before, .hal-bayar .alur li + li::before, .hal-terkirim .alur li + li::before { flex: 1; width: auto; min-width: 6px; margin: 0 6px; }
+}
+
+@media (max-width: 360px) {
+  .hal-keranjang .alur, .hal-bayar .alur, .hal-terkirim .alur { margin-left: 6px; }
+  .hal-keranjang .alur li + li::before, .hal-bayar .alur li + li::before, .hal-terkirim .alur li + li::before { min-width: 4px; margin: 0 3px; }
 }
