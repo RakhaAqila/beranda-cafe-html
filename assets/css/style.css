@@ -1033,10 +1033,6 @@ label.qty__btn:last-child { background: var(--color-peach); }
   .card .status { padding: 2px 8px; font-size: 11px; }
   .card__meta { flex-wrap: wrap; }
   .card__body .btn { min-height: 40px; padding: 0 6px; font-size: 14px; }
-  .card__body .btn-tamu,
-  .card__body .btn-login { font-size: 0; }
-  .card__body .btn-tamu::after,
-  .card__body .btn-login::after { content: "Tambah"; font-size: 14px; }
   .card__body .qty { width: 100%; height: 40px; }
   .card__body .qty__btn { width: 32px; height: 32px; }
 }
