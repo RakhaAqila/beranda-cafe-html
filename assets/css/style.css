@@ -1044,34 +1044,6 @@ label.qty__btn:last-child { background: var(--color-peach); }
   .menu__grid { margin-top: 16px; }
 }
 
-/* --- Banner geser otomatis --- */
-.promo-slider { overflow: hidden; margin-top: 23px; border-radius: 42px; }
-.promo-slider .promo { margin-top: 0; }
-@media (max-width: 760px) { .promo-slider { border-radius: 28px; } }
-
-/* Sesudah titik/panah ditekan: ganti slide dengan halus */
-.promo-slider__input:checked ~ .promo { animation: promo-muncul 0.5s ease; }
-@keyframes promo-muncul { from { opacity: 0; } to { opacity: 1; } }
-
-/* Mode otomatis */
-.promo-slider:not(:has(.promo-slider__input:checked)) .promo--merah { visibility: visible; }
-
-@media (prefers-reduced-motion: no-preference) {
-  .promo-slider:not(:has(.promo-slider__input:checked)) .promo { visibility: hidden; animation: promo-geser 18s ease-in-out infinite; }
-  .promo-slider:not(:has(.promo-slider__input:checked)) .promo--merah { animation-delay: -0.8s; }
-  .promo-slider:not(:has(.promo-slider__input:checked)) .promo--mustard { animation-delay: 5.2s; }
-  .promo-slider:not(:has(.promo-slider__input:checked)) .promo--peach { animation-delay: 11.2s; }
-  .promo-slider:not(:has(.promo-slider__input:checked)):hover .promo { animation-play-state: paused; }
-}
-
-@keyframes promo-geser {
-  0%      { visibility: visible; transform: translateX(100%); }
-  4.444%  { visibility: visible; transform: translateX(0); }
-  33.333% { visibility: visible; transform: translateX(0); }
-  37.777% { visibility: visible; transform: translateX(-100%); }
-  37.8%, 100% { visibility: hidden; transform: translateX(100%); }
-}
-
 /* Ukuran kolom profil tetap */
 @media (min-width: 761px) {
   .profil { flex-shrink: 0; }
