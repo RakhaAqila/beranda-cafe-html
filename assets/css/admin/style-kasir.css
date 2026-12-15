@@ -132,6 +132,18 @@
     font-size: 17px;
 }
 
+.produk:disabled {
+    border-color: var(--color-disable-border);
+    background: var(--color-nonaktif);
+    color: var(--color-muted);
+    cursor: not-allowed;
+}
+
+.produk:disabled .produk__foto {
+    filter: grayscale(1);
+    opacity: .6;
+}
+
 /* Pesanan */
 .pesanan {
     display: flex;

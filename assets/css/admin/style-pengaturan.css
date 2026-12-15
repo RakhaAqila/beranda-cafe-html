@@ -1,0 +1,286 @@
+/* Khusus halaman Pengaturan. Reset, sidebar, header: dari style-beranda.css */
+/* Ukuran diambil dari desain (frame 1142px lebar, sidebar 238px) */
+
+/* ===== Judul halaman + tombol ===== */
+.judul-halaman {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin: 14px 45px 23px 23px;
+}
+
+.judul-halaman__teks {
+    padding-left: 11px;
+}
+
+.judul-halaman__title {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--color-tinta);
+}
+
+.judul-halaman__desc {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--color-muted);
+}
+
+.judul-halaman__aksi {
+    display: flex;
+    flex-shrink: 0;
+    gap: 8px;
+}
+
+.judul-halaman__aksi .tombol {
+    padding: 0 12px;
+}
+
+.judul-halaman__aksi .tombol--utama { width: 88px; }
+.judul-halaman__aksi .tombol--garis { width: 81px; }
+
+/* ===== Tombol (bentuk sama dengan halaman Kasir) ===== */
+.tombol {
+    height: 37px;
+    padding: 0 20px;
+    border: 2px solid var(--color-merah-tombol);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.tombol--utama {
+    background: var(--color-merah-tombol);
+    color: var(--color-krem-latar);
+}
+
+.tombol--garis {
+    border-color: var(--color-tinta);
+    background: none;
+    color: var(--color-tinta);
+}
+
+.tombol--kecil {
+    height: 26px;
+    padding: 0 19px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* ===== Kartu pengaturan: menu kiri + isi kanan ===== */
+.pengaturan {
+    display: grid;
+    grid-template-columns: 198px minmax(0, 1fr);
+    gap: 47px;
+    margin: 0 45px 28px 23px;
+    padding: 46px 41px 44px 47px;
+    border-radius: 24px;
+    background: var(--color-peach);
+    color: var(--color-tinta);
+}
+
+/* ===== Menu kiri ===== */
+.menu-pengaturan {
+    --color-menu-aktif: #a0392b;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.menu-pengaturan__item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 40px;
+    padding: 0 13px;
+    border: 2px solid var(--color-tinta);
+    border-radius: 8px;
+    background: none;
+    color: var(--color-tinta);
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+}
+
+.menu-pengaturan__item img {
+    width: 22px;
+    height: 22px;
+}
+
+.menu-pengaturan__item.is-active {
+    border-color: var(--color-menu-aktif);
+    background: var(--color-menu-aktif);
+    color: var(--color-krem-latar);
+    box-shadow: var(--bayangan-tombol);
+}
+
+.menu-pengaturan__item.is-active img {
+    filter: brightness(0) invert(1);
+}
+
+/* ===== Isi kanan (garis pemisah vertikal di kiri) ===== */
+.profil {
+    container-type: inline-size;
+    padding-left: 20px;
+    border-left: 2px solid var(--color-krem-kartu);
+}
+
+.profil__head {
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--color-krem-kartu);
+}
+
+.profil__title {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.profil__desc {
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.profil__bagian {
+    padding-top: 11px;
+}
+
+.profil__bagian--foto {
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--color-krem-kartu);
+}
+
+.profil__bagian--alamat {
+    padding-top: 20px;
+}
+
+.profil__subjudul {
+    margin-bottom: 9px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+/* ===== Foto profil: avatar | nama | tombol ===== */
+.foto {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: start;
+    align-items: center;
+    column-gap: 16px;
+}
+
+.foto__gambar {
+    display: block;
+    width: 75px;
+    height: 75px;
+    margin-top: 1px;
+}
+
+.foto__nama {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.foto__nama strong {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.foto__aksi {
+    display: flex;
+    align-self: start;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+/* ===== Form ===== */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px 56px;
+}
+
+.form-grid--alamat {
+    row-gap: 17px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 13px;
+    line-height: 16px;
+}
+
+.field__input {
+    display: block;
+    width: 100%;
+    height: 29px;
+    padding: 0 12px;
+    border: 1.5px solid transparent;
+    border-radius: 8px;
+    background: var(--color-krem-kartu);
+    color: var(--color-tinta);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.field__input:focus {
+    outline: none;
+    border-color: var(--color-tinta);
+}
+
+/* Panah dropdown */
+select.field__input {
+    appearance: none;
+    padding-right: 34px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none' stroke='%232A1410' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    cursor: pointer;
+}
+
+/* ===== Responsif ===== */
+
+/* Kalau area isi kanan sempit: tombol foto turun, form jadi 1 kolom */
+@container (max-width: 420px) {
+    .foto {
+        grid-template-columns: auto 1fr;
+    }
+
+    .foto__aksi {
+        grid-column: 1 / -1;
+        margin-top: 12px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Layar laptop kecil: kartu dirapatkan */
+@media (max-width: 1180px) {
+    .pengaturan {
+        grid-template-columns: 180px minmax(0, 1fr);
+        gap: 28px;
+        padding: 32px 28px;
+    }
+
+    .menu-pengaturan {
+        gap: 24px;
+    }
+
+    .form-grid {
+        column-gap: 32px;
+    }
+}

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengaturan Beranda Cafe</title>
+  <link rel="icon" type="image/png" href="../assets/img/logo-beranda.png">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@700&family=Sniglet:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <link rel="stylesheet" href="../assets/css/admin/admin.css">
+  <link rel="stylesheet" href="../assets/css/admin/style-beranda.css">
+  <link rel="stylesheet" href="../assets/css/admin/style-pengaturan.css">
+</head>
+
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <img class="sidebar__logo" src="../assets/img-admin/logo-beranda.png" alt="Beranda Cafe">
+    <nav aria-label="Menu utama">
+      <ul class="nav">
+        <li><a class="nav__link" href="beranda.html"><img src="../assets/img-admin/icon-beranda.png" alt="">Beranda</a></li>
+        <li><a class="nav__link" href="kasir.html"><img src="../assets/img-admin/icon-kasir.png" alt="">Kasir</a></li>
+        <li><a class="nav__link" href="#"><img src="../assets/img-admin/icon-produk.png" alt="">Manajemen Produk</a></li>
+        <li><a class="nav__link" href="#"><img src="../assets/img-admin/icon-rekap.png" alt="">Rekap Harian</a></li>
+        <li><a class="nav__link is-active" href="#"><img src="../assets/img-admin/icon-pengaturan.png" alt="">Pengaturan</a></li>
+      </ul>
+    </nav>
+
+    <div class="help">
+      <img class="help__icon" src="../assets/img-admin/icon-bantuan.png" alt="">
+      <h2 class="help__title">Butuh Bantuan?</h2>
+      <p class="help__text">Tim customer support kami<br>siap melayani Anda 24/7.</p>
+      <button type="button" class="help__button">Hubungi Kami</button>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <!-- Header -->
+    <header class="header">
+      <span class="open-status">Buka&nbsp; (17.00)</span>
+      <button type="button" class="user">
+        <span class="user__name">Admin Kasir</span>
+        <img class="user__avatar" src="../assets/img-admin/avatar.png" alt="">
+      </button>
+    </header>
+
+    <!-- Judul halaman + tombol simpan/batal -->
+    <section class="judul-halaman">
+      <div class="judul-halaman__teks">
+        <h1 class="judul-halaman__title">Pengaturan Sistem</h1>
+        <p class="judul-halaman__desc">Atur preferensi toko, opsi pembayaran, dan opsi sistem.</p>
+      </div>
+      <div class="judul-halaman__aksi">
+        <button type="submit" form="form-profil" class="tombol tombol--utama">Simpan</button>
+        <button type="reset" form="form-profil" class="tombol tombol--garis">Batal</button>
+      </div>
+    </section>
+
+    <!-- Kartu pengaturan -->
+    <section class="pengaturan">
+
+      <!-- Menu kiri -->
+      <nav class="menu-pengaturan" aria-label="Menu pengaturan">
+        <button type="button" class="menu-pengaturan__item is-active">
+          <img src="../assets/img-admin/icon-akun.png" alt="">Akun
+        </button>
+        <button type="button" class="menu-pengaturan__item">
+          <img src="../assets/img-admin/icon-notifikasi.png" alt="">Notifikasi
+        </button>
+        <button type="button" class="menu-pengaturan__item">
+          <img src="../assets/img-admin/icon-tampilan.png" alt="">Tampilan
+        </button>
+        <button type="button" class="menu-pengaturan__item">
+          <img src="../assets/img-admin/icon-keamanan.png" alt="">Keamanan
+        </button>
+        <button type="button" class="menu-pengaturan__item">
+          <img src="../assets/img-admin/icon-bantuan-menu.png" alt="">Bantuan
+        </button>
+        <button type="button" class="menu-pengaturan__item">
+          <img src="../assets/img-admin/icon-keluar.png" alt="">Keluar
+        </button>
+      </nav>
+
+      <!-- Isi kanan -->
+      <form class="profil" id="form-profil">
+
+        <header class="profil__head">
+          <h2 class="profil__title">Informasi Profil</h2>
+          <p class="profil__desc">Konfigurasi data identitas pengguna dan informasi kontak utama.</p>
+        </header>
+
+        <!-- Foto profil -->
+        <div class="profil__bagian profil__bagian--foto">
+          <h3 class="profil__subjudul">Foto Profil</h3>
+          <div class="foto">
+            <img class="foto__gambar" src="../assets/img-admin/avatar-profil.png" alt="Foto profil">
+            <div class="foto__nama">
+              <strong>Beranda Cafe</strong>
+              <span>Admin Kasir</span>
+            </div>
+            <div class="foto__aksi">
+              <button type="button" class="tombol tombol--utama tombol--kecil">Upload Foto</button>
+              <button type="button" class="tombol tombol--garis tombol--kecil">Hapus</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Informasi organisasi -->
+        <div class="profil__bagian">
+          <h3 class="profil__subjudul">Informasi Organisasi</h3>
+          <div class="form-grid">
+            <div class="field">
+              <label for="nama-bisnis">Nama Bisnis</label>
+              <input class="field__input" type="text" id="nama-bisnis" name="nama-bisnis" value="Beranda Cafe">
+            </div>
+            <div class="field">
+              <label for="email">Alamat Email</label>
+              <input class="field__input" type="email" id="email" name="email" value="berandacafe_unj@gmail.com">
+            </div>
+            <div class="field">
+              <label for="kontak">Kontak</label>
+              <input class="field__input" type="tel" id="kontak" name="kontak" value="0812-3456-7890">
+            </div>
+          </div>
+        </div>
+
+        <!-- Alamat perusahaan -->
+        <div class="profil__bagian profil__bagian--alamat">
+          <h3 class="profil__subjudul">Alamat Perusahaan</h3>
+          <div class="form-grid form-grid--alamat">
+            <div class="field">
+              <label for="negara">Negara</label>
+              <select class="field__input" id="negara" name="negara">
+                <option value="indonesia" selected>Indonesia</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="kota">Kota</label>
+              <select class="field__input" id="kota" name="kota">
+                <option value="jakarta-pusat">Jakarta Pusat</option>
+                <option value="jakarta-utara">Jakarta Utara</option>
+                <option value="jakarta-barat">Jakarta Barat</option>
+                <option value="jakarta-selatan">Jakarta Selatan</option>
+                <option value="jakarta-timur" selected>Jakarta Timur</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="kode-pos">Kode Pos</label>
+              <input class="field__input" type="text" id="kode-pos" name="kode-pos" inputmode="numeric" value="13220">
+            </div>
+          </div>
+        </div>
+
+      </form>
+    </section>
+
+  </main>
+</body>
+</html>
