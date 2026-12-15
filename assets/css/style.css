@@ -1088,3 +1088,43 @@ label.qty__btn:last-child { background: var(--color-peach); }
 @media (min-width: 761px) and (max-width: 1024px) {
   .profil__tombol { width: 160px; }
 }
+
+/* rapihin ukuran tulisan dihp */
+@media (max-width: 600px) {
+  /* Judul halaman */
+  html body .keranjang__judul h1,
+  html body .bayar__judul h1,
+  html body .riwayat__judul { font-size: 26px; }
+  html body .kartu-terkirim__judul { font-size: 22px; }
+
+  /* Subjudul */
+  html body .langkah { font-size: 16px; }
+  html body .pesanan h2 { font-size: 20px; }
+  html body .item__info h2 { font-size: 16px; }
+
+  /* Tulisan isi */
+  html body .keranjang__jumlah,
+  html body .riwayat__sub,
+  html body .kartu-terkirim__teks,
+  html body .kartu-terkirim__rincian dt,
+  html body .kartu-terkirim__rincian dd,
+  html body .metode__teks strong,
+  html body .rekening dd,
+  html body .order__waktu strong { font-size: 14px; }
+  html body .order__info span { font-size: 13px; }
+  html body .jumlah-bayar span { white-space: nowrap; font-size: 14px; }
+
+  /* Harga */
+  html body .item__subtotal strong,
+  html body .order__total strong,
+  html body .jumlah-bayar strong { font-size: 16px; }
+  html body .ringkasan .ringkasan__total strong,
+  html body .bar-bayar strong { font-size: 19px; }
+
+  /* Tombol dan link kembali */
+  html body main .btn,
+  html body .bar-bayar .btn,
+  html body .keranjang__kembali,
+  html body .bayar__kembali,
+  html body .kembali { font-size: 14px; }
+}
