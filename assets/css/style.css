@@ -1173,3 +1173,6 @@ label.qty__btn:last-child { background: var(--color-peach); }
   .header__logo img { width: 62px; }
   .header__login, .header__register { padding-inline: 10px; font-size: 14px; }
 }
+
+/* keranjang di navbar dihapus di semua ukuran */
+html body .header .icon-btn--cart, html body .header .cart-tamu { display: none !important; }
