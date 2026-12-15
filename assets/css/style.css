@@ -1031,10 +1031,10 @@ label.qty__btn:last-child { background: var(--color-peach); }
   .card__meta { margin: 6px 0 10px; gap: 4px; }
   .card__price { font-size: 14px; }
   .card .status { padding: 2px 8px; font-size: 11px; }
-  .card .status--ready { display: none; } /* cukup tandai yang habis */
+  .card__meta { flex-wrap: wrap; }
   .card__body .btn { min-height: 40px; padding: 0 6px; font-size: 14px; }
   .card__body .btn-tamu,
-  .card__body .btn-login { font-size: 0; } /* teks diperpendek */
+  .card__body .btn-login { font-size: 0; }
   .card__body .btn-tamu::after,
   .card__body .btn-login::after { content: "+ Tambah"; font-size: 14px; }
   .card__body .qty { width: 100%; height: 40px; }
@@ -1127,4 +1127,12 @@ label.qty__btn:last-child { background: var(--color-peach); }
   html body .keranjang__kembali,
   html body .bayar__kembali,
   html body .kembali { font-size: 14px; }
+}
+
+/* tinggi navbar sama di mobile */
+@media (max-width: 760px) {
+  .header__login,
+  .header__register { box-sizing: border-box; height: 46px; min-height: 46px; }
+  .profil__tombol { box-sizing: border-box; height: 46px; min-height: 46px; padding-block: 0; }
+  .profil__tombol .profil__avatar { width: 36px; height: 36px; }
 }
