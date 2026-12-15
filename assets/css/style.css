@@ -1136,3 +1136,17 @@ label.qty__btn:last-child { background: var(--color-peach); }
   .profil__tombol { box-sizing: border-box; height: 46px; min-height: 46px; padding-block: 0; }
   .profil__tombol .profil__avatar { width: 36px; height: 36px; }
 }
+
+/* tombol X di detail menu */
+.popup__close.detail__tutup {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1.5px solid var(--color-tinta);
+  border-radius: 50%;
+  background: var(--color-krem-kartu);
+  color: var(--color-tinta);
+  box-shadow: 0 2px 8px rgba(42, 20, 16, 0.35);
+}
+.popup__close.detail__tutup:hover { background: var(--color-tinta); color: var(--color-krem-kartu); }
