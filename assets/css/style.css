@@ -1036,7 +1036,7 @@ label.qty__btn:last-child { background: var(--color-peach); }
   .card__body .btn-tamu,
   .card__body .btn-login { font-size: 0; }
   .card__body .btn-tamu::after,
-  .card__body .btn-login::after { content: "+ Tambah"; font-size: 14px; }
+  .card__body .btn-login::after { content: "Tambah"; font-size: 14px; }
   .card__body .qty { width: 100%; height: 40px; }
   .card__body .qty__btn { width: 32px; height: 32px; }
 }
@@ -1150,3 +1150,30 @@ label.qty__btn:last-child { background: var(--color-peach); }
   box-shadow: 0 2px 8px rgba(42, 20, 16, 0.35);
 }
 .popup__close.detail__tutup:hover { background: var(--color-tinta); color: var(--color-krem-kartu); }
+
+/* navbar satu baris, pencarian di bawah logo kaca pada mobile */
+.cari-ikon, .status-menu { display: none; }
+
+@media (max-width: 760px) {
+  .header__inner { position: relative; flex-wrap: nowrap; gap: 8px; }
+  .header .open-status { display: none; }
+  .cari-ikon { display: grid; order: 1; margin-left: auto; cursor: pointer; }
+  .header__logo { margin-right: 0; }
+  .header:has(.search__input:focus) .cari-ikon { background: var(--color-tinta); color: var(--color-krem-kartu); }
+
+  .header .search { opacity: 0; pointer-events: none; order: 0; position: absolute; top: calc(100% + 8px); left: 12px; right: 12px; flex-basis: auto; box-shadow: 0 8px 20px rgba(42, 20, 16, 0.2); }
+  .header .search:focus-within { opacity: 1; pointer-events: auto; }
+
+  .header__login, .header__register, .profil { order: 2; }
+  .header__login, .header__register { padding-inline: 14px; }
+
+  #menu, .kat { scroll-margin-top: 90px; }
+  .toast { top: 86px; }
+
+  .status-menu { display: flex; align-items: center; gap: 8px; margin: 22px 0 10px; color: var(--color-hijau-ready); font-size: 13px; font-weight: 700; }
+  .status-menu::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--color-hijau-ready); }
+}
+@media (max-width: 360px) {
+  .header__logo img { width: 62px; }
+  .header__login, .header__register { padding-inline: 10px; font-size: 14px; }
+}
