@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riwayat Pembelian - Beranda Cafe</title>
+  <link rel="icon" type="image/png" href="../assets/img/logo-beranda.png">
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/riwayat.css">
+</head>
+<body class="hal-riwayat">
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="../index.html" class="header__logo"><img src="../assets/img/logo-beranda.png" alt="Beranda Cafe" width="76"></a>
+      <span class="open-status"><span class="open-status__dot"></span>Buka&nbsp; (17.00)</span>
+      <a href="../keranjang/index.html" class="icon-btn icon-btn--cart" aria-label="Keranjang">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l2.5-3.5h11L20 7v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 7h16M15.5 10.5a3.5 3.5 0 0 1-7 0"/></svg>
+      </a>
+      <div class="profil">
+        <input class="profil__cek" type="checkbox" id="profil-buka" aria-label="Buka menu profil">
+        <label for="profil-buka" class="profil__tombol text-tombol">
+          <span class="profil__avatar">R</span>
+          <span class="profil__nama">Rakha Anjani Sirait</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
+        </label>
+        <label for="profil-buka" class="profil__luar" aria-hidden="true"></label>
+        <div class="profil__menu shadow-retro-popup">
+          <div class="profil__info">
+            <span class="profil__avatar">R</span>
+            <p><strong>Rakha Anjani Sirait</strong><span>rakha02@egmail.com</span></p>
+          </div>
+          <a href="index.html" class="profil__item" aria-current="page"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Riwayat Pembelian</a>
+          <a href="../keranjang/index.html" class="profil__item"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l2.5-3.5h11L20 7v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 7h16M15.5 10.5a3.5 3.5 0 0 1-7 0"/></svg> Keranjang Saya</a>
+          <a href="../index.html" class="profil__item profil__keluar"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H5v16h4M10 12h10M16 8l4 4-4 4"/></svg> Keluar</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container riwayat">
+    <a href="../index.html" class="kembali"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Kembali ke Beranda</a>
+    <h1 class="riwayat__judul">Riwayat Pembelian</h1>
+    <p class="riwayat__sub">Semua pesanan yang pernah kamu buat, terbaru di atas.</p>
+
+    <div class="filter-status" role="radiogroup" aria-label="Saring status pesanan">
+      <input type="radio" name="status" id="f-semua" class="filter-status__input" checked>
+      <label for="f-semua" class="filter-status__tombol">Semua</label>
+      <input type="radio" name="status" id="f-menunggu" class="filter-status__input">
+      <label for="f-menunggu" class="filter-status__tombol">Menunggu verifikasi</label>
+      <input type="radio" name="status" id="f-diproses" class="filter-status__input">
+      <label for="f-diproses" class="filter-status__tombol">Diproses</label>
+      <input type="radio" name="status" id="f-selesai" class="filter-status__input">
+      <label for="f-selesai" class="filter-status__tombol">Selesai</label>
+      <input type="radio" name="status" id="f-batal" class="filter-status__input">
+      <label for="f-batal" class="filter-status__tombol">Dibatalkan</label>
+    </div>
+
+    <div class="daftar">
+      <details class="order" data-status="selesai">
+        <summary class="order__ringkas">
+          <span class="order__waktu"><strong>22 Okt 2026</strong><small>14:32</small></span>
+          <span class="order__info"><strong>#BC-0412</strong><span>Strawberry Milk &times;2</span></span>
+          <span class="order__status">Selesai</span>
+          <span class="order__total"><small>Total</small><strong>Rp 20.000</strong></span>
+          <span class="order__panah" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+        </summary>
+        <div class="order__detail">
+          <dl>
+            <div><dt>Strawberry Milk &times;2</dt><dd>Rp 20.000</dd></div>
+          </dl>
+          <dl>
+            <div><dt>Metode pembayaran</dt><dd>Transfer Bank</dd></div>
+            <div><dt>Ambil di</dt><dd>SFD Tower A Lt. 1</dd></div>
+          </dl>
+          <label for="struk-412" class="btn btn--outline order__struk text-tombol"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg> Lihat Struk</label>
+        </div>
+      </details>
+
+      <details class="order" data-status="diproses">
+        <summary class="order__ringkas">
+          <span class="order__waktu"><strong>19 Okt 2026</strong><small>10:11</small></span>
+          <span class="order__info"><strong>#BC-0405</strong><span>Strawberry Milk &times;2, Teh Tarik &times;1, Brownies Cookies &times;3</span></span>
+          <span class="order__status">Diproses</span>
+          <span class="order__total"><small>Total</small><strong>Rp 60.000</strong></span>
+          <span class="order__panah" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+        </summary>
+        <div class="order__detail">
+          <dl>
+            <div><dt>Strawberry Milk &times;2</dt><dd>Rp 20.000</dd></div>
+            <div><dt>Teh Tarik &times;1</dt><dd>Rp 10.000</dd></div>
+            <div><dt>Brownies Cookies &times;3</dt><dd>Rp 30.000</dd></div>
+          </dl>
+          <dl>
+            <div><dt>Metode pembayaran</dt><dd>QRIS</dd></div>
+            <div><dt>Ambil di</dt><dd>SFD Tower A Lt. 1</dd></div>
+          </dl>
+          <label for="struk-405" class="btn btn--outline order__struk text-tombol"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg> Lihat Struk</label>
+        </div>
+      </details>
+
+      <details class="order" data-status="menunggu">
+        <summary class="order__ringkas">
+          <span class="order__waktu"><strong>4 Okt 2026</strong><small>12:51</small></span>
+          <span class="order__info"><strong>#BC-0388</strong><span>Strawberry Milk &times;2, Teh Tarik &times;1, Brownies Cookies &times;3</span></span>
+          <span class="order__status">Menunggu verifikasi</span>
+          <span class="order__total"><small>Total</small><strong>Rp 60.000</strong></span>
+          <span class="order__panah" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+        </summary>
+        <div class="order__detail">
+          <dl>
+            <div><dt>Strawberry Milk &times;2</dt><dd>Rp 20.000</dd></div>
+            <div><dt>Teh Tarik &times;1</dt><dd>Rp 10.000</dd></div>
+            <div><dt>Brownies Cookies &times;3</dt><dd>Rp 30.000</dd></div>
+          </dl>
+          <dl>
+            <div><dt>Metode pembayaran</dt><dd>Transfer Bank</dd></div>
+            <div><dt>Ambil di</dt><dd>SFD Tower A Lt. 1</dd></div>
+          </dl>
+        </div>
+      </details>
+
+      <details class="order" data-status="batal">
+        <summary class="order__ringkas">
+          <span class="order__waktu"><strong>27 Sep 2026</strong><small>15:02</small></span>
+          <span class="order__info"><strong>#BC-0351</strong><span>Strawberry Milk &times;2, Teh Tarik &times;1, Brownies Cookies &times;3</span></span>
+          <span class="order__status">Dibatalkan</span>
+          <span class="order__total"><small>Total</small><strong>Rp 60.000</strong></span>
+          <span class="order__panah" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
+        </summary>
+        <div class="order__detail">
+          <dl>
+            <div><dt>Strawberry Milk &times;2</dt><dd>Rp 20.000</dd></div>
+            <div><dt>Teh Tarik &times;1</dt><dd>Rp 10.000</dd></div>
+            <div><dt>Brownies Cookies &times;3</dt><dd>Rp 30.000</dd></div>
+          </dl>
+          <dl>
+            <div><dt>Metode pembayaran</dt><dd>QRIS</dd></div>
+            <div><dt>Keterangan</dt><dd>Pesanan ini dibatalkan</dd></div>
+          </dl>
+        </div>
+      </details>
+    </div>
+
+    <!-- Popup struk -->
+    <input type="radio" name="struk" id="struk-tutup" class="struk-state" checked>
+    <input type="radio" name="struk" id="struk-412" class="struk-state">
+    <input type="radio" name="struk" id="struk-405" class="struk-state">
+
+    <div class="struk struk--412">
+      <label for="struk-tutup" class="struk__latar" aria-hidden="true"></label>
+      <div class="struk__box shadow-retro-popup" role="dialog" aria-modal="true" aria-label="Struk pesanan #BC-0412">
+        <label for="struk-tutup" class="struk__tutup" aria-label="Tutup struk"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></label>
+        <div class="struk__isi">
+          <header class="struk__kop">
+            <img src="../assets/img/logo-beranda.png" alt="" width="120">
+            <h2>BERANDA CAFE</h2>
+            <p>Gedung SFD Tower, Kampus A, Jl. R.Mangun Muka Raya No.1A, RT.11/RW.14, Rawamangun, Kec. Pulo Gadung, Kota Jakarta Timur</p>
+          </header>
+          <dl class="struk__info">
+            <div><dt>No. pesanan</dt><dd>#BC-0412</dd></div>
+            <div><dt>Kasir / Sistem</dt><dd>Sistem Online (Admin: [NAMA])</dd></div>
+            <div><dt>Tanggal</dt><dd>22 Okt 2026</dd></div>
+            <div><dt>Waktu</dt><dd>14:32 WIB</dd></div>
+          </dl>
+          <h3>Rincian Pesanan</h3>
+          <table class="struk__tabel">
+            <thead><tr><th>Menu</th><th>Qty</th><th>Harga</th><th>Subtotal</th></tr></thead>
+            <tbody>
+              <tr><td>Strawberry Milk</td><td>2</td><td>Rp 10.000</td><td>Rp 20.000</td></tr>
+            </tbody>
+          </table>
+          <h3 class="struk__bayar-judul">Rincian Pembayaran</h3>
+          <dl class="struk__bayar">
+            <div><dt>Metode Pembayaran</dt><dd class="struk__metode">Transfer Bank</dd></div>
+            <div><dt>Total Belanja</dt><dd>Rp 20.000</dd></div>
+          </dl>
+        </div>
+        <div class="struk__aksi">
+          <button type="button" class="btn btn--primary btn--block text-tombol"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 18H4v-7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v7h-3M7 15h10v5H7z"/></svg> Unduh / Cetak Struk</button>
+          <a href="../index.html#menu" class="btn btn--outline btn--block text-tombol"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l2.5-3.5h11L20 7v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 7h16M15.5 10.5a3.5 3.5 0 0 1-7 0"/></svg> Pesan Lagi</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="struk struk--405">
+      <label for="struk-tutup" class="struk__latar" aria-hidden="true"></label>
+      <div class="struk__box shadow-retro-popup" role="dialog" aria-modal="true" aria-label="Struk pesanan #BC-0405">
+        <label for="struk-tutup" class="struk__tutup" aria-label="Tutup struk"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></label>
+        <div class="struk__isi">
+          <header class="struk__kop">
+            <img src="../assets/img/logo-beranda.png" alt="" width="120">
+            <h2>BERANDA CAFE</h2>
+            <p>Gedung SFD Tower, Kampus A, Jl. R.Mangun Muka Raya No.1A, RT.11/RW.14, Rawamangun, Kec. Pulo Gadung, Kota Jakarta Timur</p>
+          </header>
+          <dl class="struk__info">
+            <div><dt>No. pesanan</dt><dd>#BC-0405</dd></div>
+            <div><dt>Kasir / Sistem</dt><dd>Sistem Online (Admin: [NAMA])</dd></div>
+            <div><dt>Tanggal</dt><dd>19 Okt 2026</dd></div>
+            <div><dt>Waktu</dt><dd>10:11 WIB</dd></div>
+          </dl>
+          <h3>Rincian Pesanan</h3>
+          <table class="struk__tabel">
+            <thead><tr><th>Menu</th><th>Qty</th><th>Harga</th><th>Subtotal</th></tr></thead>
+            <tbody>
+              <tr><td>Strawberry Milk</td><td>2</td><td>Rp 10.000</td><td>Rp 20.000</td></tr>
+              <tr><td>Teh Tarik</td><td>1</td><td>Rp 10.000</td><td>Rp 10.000</td></tr>
+              <tr><td>Brownies Cookies</td><td>3</td><td>Rp 10.000</td><td>Rp 30.000</td></tr>
+            </tbody>
+          </table>
+          <h3 class="struk__bayar-judul">Rincian Pembayaran</h3>
+          <dl class="struk__bayar">
+            <div><dt>Metode Pembayaran</dt><dd class="struk__metode">QRIS</dd></div>
+            <div><dt>Total Belanja</dt><dd>Rp 60.000</dd></div>
+          </dl>
+        </div>
+        <div class="struk__aksi">
+          <button type="button" class="btn btn--primary btn--block text-tombol"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 18H4v-7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v7h-3M7 15h10v5H7z"/></svg> Unduh / Cetak Struk</button>
+          <a href="../index.html#menu" class="btn btn--outline btn--block text-tombol"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l2.5-3.5h11L20 7v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zM4 7h16M15.5 10.5a3.5 3.5 0 0 1-7 0"/></svg> Pesan Lagi</a>
+        </div>
+      </div>
+    </div>
+
+
+    <button type="button" class="btn btn--outline muat text-tombol">Muat lebih banyak</button>
+
+    <!-- Tampilan untuk user yang belum pernah pesan (lihat: index.html#kosong) -->
+    <section class="kosong-riwayat" id="kosong">
+      <span class="kosong-riwayat__ikon" aria-hidden="true"><svg width="44" height="44" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></span>
+      <h2>Belum ada pesanan</h2>
+      <p>Pesanan yang sudah kamu buat akan muncul di sini.</p>
+      <a href="../index.html#menu" class="btn btn--primary text-tombol">Mulai Pesan</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img src="../assets/img/logo-beranda.png" alt="Beranda Cafe" width="62">
+      <p class="footer__info text-body-kecil">SFD Tower A Lt. 1, UNJ Kampus A · 07.00 - 17.00 · @berandacafe.unj</p>
+    </div>
+  </footer>
+</body>
+</html>
