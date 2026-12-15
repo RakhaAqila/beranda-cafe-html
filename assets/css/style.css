@@ -1127,8 +1127,7 @@ label.qty__btn:last-child { background: var(--color-peach); }
   .header .open-status { display: none; }
   .cari-ikon { display: grid; order: 1; margin-left: auto; cursor: pointer; }
   .header__logo { margin-right: 0; }
-  .header:has(.search__input:focus) .cari-ikon { background: var(--color-tinta); color: var(--color-krem-kartu); }
-
+  .header:has(.search__input:focus) .cari-ikon { pointer-events: none; background: var(--color-tinta); color: var(--color-krem-kartu); }
   .header .search { opacity: 0; pointer-events: none; order: 0; position: absolute; top: calc(100% + 8px); left: 12px; right: 12px; flex-basis: auto; box-shadow: 0 8px 20px rgba(42, 20, 16, 0.2); }
   .header .search:focus-within { opacity: 1; pointer-events: auto; }
 
