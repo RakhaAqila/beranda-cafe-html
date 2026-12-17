@@ -1033,10 +1033,6 @@ label.qty__btn:last-child { background: var(--color-peach); }
   .card .status { padding: 2px 8px; font-size: 11px; }
   .card__meta { flex-wrap: wrap; }
   .card__body .btn { min-height: 40px; padding: 0 6px; font-size: 14px; }
-  .card__body .btn-tamu,
-  .card__body .btn-login { font-size: 0; }
-  .card__body .btn-tamu::after,
-  .card__body .btn-login::after { content: "+ Tambah"; font-size: 14px; }
   .card__body .qty { width: 100%; height: 40px; }
   .card__body .qty__btn { width: 32px; height: 32px; }
 }
@@ -1046,34 +1042,6 @@ label.qty__btn:last-child { background: var(--color-peach); }
   .filter { flex-wrap: nowrap; gap: 8px; margin-top: 20px; overflow-x: auto; scrollbar-width: none; }
   .filter__chip { flex-shrink: 0; height: 36px; padding: 0 12px; font-size: 14px; }
   .menu__grid { margin-top: 16px; }
-}
-
-/* --- Banner geser otomatis --- */
-.promo-slider { overflow: hidden; margin-top: 23px; border-radius: 42px; }
-.promo-slider .promo { margin-top: 0; }
-@media (max-width: 760px) { .promo-slider { border-radius: 28px; } }
-
-/* Sesudah titik/panah ditekan: ganti slide dengan halus */
-.promo-slider__input:checked ~ .promo { animation: promo-muncul 0.5s ease; }
-@keyframes promo-muncul { from { opacity: 0; } to { opacity: 1; } }
-
-/* Mode otomatis */
-.promo-slider:not(:has(.promo-slider__input:checked)) .promo--merah { visibility: visible; }
-
-@media (prefers-reduced-motion: no-preference) {
-  .promo-slider:not(:has(.promo-slider__input:checked)) .promo { visibility: hidden; animation: promo-geser 18s ease-in-out infinite; }
-  .promo-slider:not(:has(.promo-slider__input:checked)) .promo--merah { animation-delay: -0.8s; }
-  .promo-slider:not(:has(.promo-slider__input:checked)) .promo--mustard { animation-delay: 5.2s; }
-  .promo-slider:not(:has(.promo-slider__input:checked)) .promo--peach { animation-delay: 11.2s; }
-  .promo-slider:not(:has(.promo-slider__input:checked)):hover .promo { animation-play-state: paused; }
-}
-
-@keyframes promo-geser {
-  0%      { visibility: visible; transform: translateX(100%); }
-  4.444%  { visibility: visible; transform: translateX(0); }
-  33.333% { visibility: visible; transform: translateX(0); }
-  37.777% { visibility: visible; transform: translateX(-100%); }
-  37.8%, 100% { visibility: hidden; transform: translateX(100%); }
 }
 
 /* Ukuran kolom profil tetap */
@@ -1150,3 +1118,32 @@ label.qty__btn:last-child { background: var(--color-peach); }
   box-shadow: 0 2px 8px rgba(42, 20, 16, 0.35);
 }
 .popup__close.detail__tutup:hover { background: var(--color-tinta); color: var(--color-krem-kartu); }
+
+/* navbar satu baris, pencarian di bawah logo kaca pada mobile */
+.cari-ikon, .status-menu { display: none; }
+
+@media (max-width: 760px) {
+  .header__inner { position: relative; flex-wrap: nowrap; gap: 8px; }
+  .header .open-status { display: none; }
+  .cari-ikon { display: grid; order: 1; margin-left: auto; cursor: pointer; }
+  .header__logo { margin-right: 0; }
+  .header:has(.search__input:focus) .cari-ikon { pointer-events: none; background: var(--color-tinta); color: var(--color-krem-kartu); }
+  .header .search { opacity: 0; pointer-events: none; order: 0; position: absolute; top: calc(100% + 8px); left: 12px; right: 12px; flex-basis: auto; box-shadow: 0 8px 20px rgba(42, 20, 16, 0.2); }
+  .header .search:focus-within { opacity: 1; pointer-events: auto; }
+
+  .header__login, .header__register, .profil { order: 2; }
+  .header__login, .header__register { padding-inline: 14px; }
+
+  #menu, .kat { scroll-margin-top: 90px; }
+  .toast { top: 86px; }
+
+  .status-menu { display: flex; align-items: center; gap: 8px; margin: 22px 0 10px; color: var(--color-hijau-ready); font-size: 13px; font-weight: 700; }
+  .status-menu::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--color-hijau-ready); }
+}
+@media (max-width: 360px) {
+  .header__logo img { width: 62px; }
+  .header__login, .header__register { padding-inline: 10px; font-size: 14px; }
+}
+
+/* keranjang di navbar dihapus di semua ukuran */
+html body .header .icon-btn--cart, html body .header .cart-tamu { display: none !important; }

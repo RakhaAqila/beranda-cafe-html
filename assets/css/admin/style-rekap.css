@@ -1,0 +1,580 @@
+/* Reset dan dasar halaman */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+
+body {
+    font-family: var(--font-utama);
+    color: var(--color-tinta);
+    background: var(--color-krem-latar);
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* Sidebar */
+.sidebar {
+    width: 300px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 38px 34px 27px 36px;
+    background: var(--color-merah-hero);
+    color: var(--color-putih);
+}
+
+.sidebar__logo {
+    width: 181px;
+    margin-left: 24px;
+}
+
+.nav {
+    margin-top: 40px;
+    position: relative;
+    display: grid;
+    gap: 24px;
+}
+
+.nav::before {
+    content: "";
+    position: absolute;
+    top: -28px;
+    left: 18px;
+    width: 197px;
+    border-top: 1px solid var(--color-krem-latar);
+}
+
+.nav__link {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    height: 40px;
+    padding-left: 13px;
+    border-radius: var(--radius-kecil);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.nav__link img {
+    width: 31px;
+}
+
+.nav__link.is-active {
+    background: var(--color-utama-gelap);
+}
+
+
+/* Kotak bantuan */
+.help {
+    position: relative;
+    margin-top: auto;
+    padding: 45px 8px 18px;
+    border-radius: var(--radius-sedang);
+    background: var(--color-utama-gelap);
+    box-shadow: var(--bayangan-bantuan);
+    text-align: center;
+}
+
+.help__icon {
+    position: absolute;
+    top: -31px;
+    left: 50%;
+    width: 62px;
+    translate: -50%;
+}
+
+.help__title {
+    font-size: 21px;
+}
+
+.help__text {
+    margin: 7px 0 15px;
+    font-size: 14.5px;
+    line-height: 18px;
+}
+
+.help__button {
+    width: 158px;
+    height: 32px;
+    border: 1px solid var(--color-bantuan-garis);
+    border-radius: 9px;
+    background: var(--color-bantuan-tombol);
+    color: var(--color-putih);
+    font-size: 16px;
+    font-weight: 600;
+    box-shadow: var(--bayangan-tombol);
+}
+
+
+/* Main & Header */
+.main {
+    flex: 1;
+    min-width: 0;
+    padding-bottom: 32px;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    height: 101px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 23px 57px 0 29px;
+    background: var(--color-krem-kartu);
+}
+
+.open-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 34px;
+    padding: 0 14px;
+    border-radius: 17px;
+    background: var(--color-hijau-latar);
+    color: var(--color-hijau-ready);
+    font-size: 14.5px;
+    font-weight: 700;
+}
+
+.open-status::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.user {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 199px;
+    height: 47px;
+    margin-top: -6px;
+    border: 0;
+    background: none;
+}
+
+.user__name {
+    width: 185px;
+    height: 47px;
+    padding: 12px 0 0 44px;
+    border: 1px solid var(--color-tinta);
+    border-radius: 24px;
+    background: var(--color-akun);
+    text-align: left;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.user__name::before {
+    content: "";
+    position: absolute;
+    left: 18px;
+    top: 17px;
+    width: 8px;
+    height: 8px;
+    border: solid var(--color-tinta);
+    border-width: 0 2px 2px 0;
+    rotate: 45deg;
+}
+
+.user__avatar {
+    position: absolute;
+    right: 0;
+    top: -4px;
+    width: 54px;
+}
+
+
+/* Konten Rekap Harian */
+.content {
+    flex: 1;
+    padding: 8px 24px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.page-head__title {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.page-head__subtitle {
+    font-size: 14.5px;
+    color: var(--color-muted);
+}
+
+.report-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.period-switch {
+    display: flex;
+    gap: 8px;
+}
+
+.period-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 96px;
+    height: 42px;
+    padding: 0 18px;
+    border: 1px solid var(--color-tinta);
+    border-radius: 10px;
+    background: var(--color-krem-kartu);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.period-btn.is-active {
+    border-color: var(--color-merah-tombol);
+    background: var(--color-merah-tombol);
+    color: var(--color-putih);
+}
+
+.export-link {
+    border: 0;
+    background: none;
+    color: var(--color-merah-tombol);
+    font-size: 14.5px;
+    font-weight: 700;
+}
+
+
+/* 4 Kartu Ringkasan */
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.summary-card {
+    padding: 18px 20px;
+    border-radius: var(--radius-sedang);
+    background: var(--color-peach);
+}
+
+.summary-card__label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-muted);
+    margin-bottom: 10px;
+}
+
+.summary-card__value {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+
+/* Grid Bawah */
+.report-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1.65fr 1fr;
+    gap: 18px;
+    align-items: start;
+}
+
+.report-panel {
+    padding: 20px 18px;
+    border-radius: var(--radius-besar);
+    background: var(--color-peach);
+}
+
+.report-panel__title {
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+
+/* Tabel Transaksi */
+.trx-table__head,
+.trx-table__row {
+    display: grid;
+    grid-template-columns: 78px 46px 1.6fr 64px 86px 76px;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 13.5px;
+}
+
+.trx-table__head {
+    margin-bottom: 8px;
+    background: var(--color-krem-kartu);
+    font-weight: 700;
+}
+
+.trx-table__row {
+    margin-bottom: 8px;
+    background: var(--color-krem-latar);
+}
+
+.trx-table__row:nth-child(even) {
+    background: var(--color-krem-kartu);
+}
+
+.trx-table__code,
+.trx-table__total {
+    font-weight: 600;
+}
+
+.btn-detail {
+    height: 30px;
+    padding: 0 12px;
+    border: 1px solid var(--color-tinta);
+    border-radius: 8px;
+    background: var(--color-krem-latar);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* Rekap Metode Pembayaran */
+.payment-item {
+    margin-bottom: 22px;
+}
+
+.payment-item__name {
+    display: block;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.payment-item__meta {
+    font-size: 14px;
+    color: var(--color-muted);
+    margin-bottom: 10px;
+}
+
+.progress {
+    width: 100%;
+    height: 16px;
+    border-radius: 999px;
+    background: var(--color-nonaktif);
+    overflow: hidden;
+}
+
+.progress__bar {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--color-merah-tombol);
+}
+
+.payment-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+
+/* Notif Toast (Export PDF / Excel) */
+.toast-notif {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    left: auto;
+    bottom: auto;
+    margin: 0;
+    padding: 12px 24px;
+    border: 1px solid var(--color-pinggir-kartu);
+    border-radius: 10px;
+    background: var(--color-peach);
+    color: var(--color-tinta);
+    font-size: 15px;
+    font-weight: 700;
+    box-shadow: 0 8px 24px rgba(42, 20, 16, .18);
+}
+
+
+/* Modal Detail Rekapan */
+.detail-modal {
+    width: min(640px, calc(100vw - 32px));
+    margin: auto;
+    border: 1px solid var(--color-pinggir-kartu);
+    border-radius: 20px;
+    background: var(--color-krem-kartu);
+    color: var(--color-tinta);
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(42, 20, 16, .25);
+}
+
+.detail-modal::backdrop {
+    background: var(--color-overlay);
+}
+
+.detail-modal__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 26px;
+    background: var(--color-peach);
+}
+
+.detail-modal__title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.detail-modal__code {
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.badge-lunas {
+    padding: 3px 14px;
+    border-radius: 999px;
+    background: var(--color-hijau-latar);
+    color: var(--color-hijau-ready);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.detail-modal__close {
+    width: 28px;
+    height: 28px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--color-pinggir-kartu);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.detail-modal__section {
+    padding: 10px 26px 18px;
+}
+
+.detail-modal__section + .detail-modal__section {
+    border-top: 6px solid var(--color-peach);
+    padding-top: 16px;
+}
+
+.detail-list__item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 0;
+    font-size: 15px;
+    border-bottom: 1px solid var(--color-pinggir-kartu);
+}
+
+.detail-list__item:last-child {
+    border-bottom: 0;
+    padding-bottom: 4px;
+}
+
+.detail-list__item dt {
+    color: var(--color-muted);
+}
+
+.detail-list__item dd {
+    font-weight: 700;
+    text-align: right;
+}
+
+.detail-modal__label {
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: .04em;
+    color: var(--color-muted);
+    margin-bottom: 10px;
+}
+
+.detail-order__row {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 0;
+    font-size: 15px;
+}
+
+.detail-order__total {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--color-pinggir-kartu);
+    font-size: 16px;
+    font-weight: 800;
+}
+/* Tabel rekap bulanan: 6 kolom tanpa tombol aksi */
+.trx-table--bulanan .trx-table__head,
+.trx-table--bulanan .trx-table__row {
+    grid-template-columns: 62px 36px 1.3fr 86px 86px 92px;
+}
+
+/* Toggle Harian / Bulanan tanpa JS (radio + :has) */
+.period-radio {
+    display: none;
+}
+
+.period-btn {
+    cursor: pointer;
+}
+
+.view-bulanan,
+.only-bulanan {
+    display: none;
+}
+
+.content:has(#periodBulanan:checked) .view-harian,
+.content:has(#periodBulanan:checked) .only-harian {
+    display: none;
+}
+
+.content:has(#periodBulanan:checked) .view-bulanan,
+.content:has(#periodBulanan:checked) .only-bulanan {
+    display: block;
+}
+
+.content:has(#periodHarian:checked) .period-btn--harian,
+.content:has(#periodBulanan:checked) .period-btn--bulanan {
+    border-color: var(--color-merah-tombol);
+    background: var(--color-merah-tombol);
+    color: var(--color-putih);
+}

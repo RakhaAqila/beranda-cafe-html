@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manajemen Produk</title>
+    <link rel="icon" type="image/png" href="../assets/img/logo-beranda.png">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@700&family=Sniglet:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/admin/admin.css">
+    <link rel="stylesheet" href="../assets/css/admin/style-manajemen-produk.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <img class="sidebar__logo" src="../assets/img-admin/logo-beranda.png" alt="Beranda Cafe">
+        <nav aria-label="Menu utama">
+            <ul class="nav">
+                <li><a class="nav__link" href="beranda.html"><img src="../assets/img-admin/icon-beranda.png" alt="">Beranda</a></li>
+                <li><a class="nav__link" href="kasir.html"><img src="../assets/img-admin/icon-kasir.png" alt="">Kasir</a></li>
+                <li><a class="nav__link is-active" href="manajemen-produk.html"><img src="../assets/img-admin/icon-produk.png" alt="">Manajemen Produk</a></li>
+                <li><a class="nav__link" href="rekap-penjualan.html"><img src="../assets/img-admin/icon-rekap.png" alt="">Rekap Penjualan</a></li>
+                <li><a class="nav__link" href="pengaturan.html"><img src="../assets/img-admin/icon-pengaturan.png" alt="">Pengaturan</a></li>
+            </ul>
+        </nav>
+
+        <div class="help">
+            <img class="help__icon" src="../assets/img-admin/icon-bantuan.png" alt="">
+            <h2 class="help__title">Butuh Bantuan?</h2>
+            <p class="help__text">Tim customer support kami<br>siap melayani Anda 24/7.</p>
+            <button type="button" class="help__button">Hubungi Kami</button>
+        </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <main class="main">
+        <header class="header">
+            <span class="open-status">Buka&nbsp; (16.00)</span>
+            <button type="button" class="user">
+                <span class="user__name">Admin Kasir</span>
+                <img class="user__avatar" src="../assets/img-admin/avatar.png" alt="">
+            </button>
+        </header>
+
+        <section class="content">
+            <div class="page-head">
+                <h1 class="page-head__title">Manajemen Menu</h1>
+                <p class="page-head__subtitle">Tambah, ubah, dan hapus menu. Klik indikator Buka/Tutup di kiri atas untuk ubah status toko.</p>
+            </div>
+
+            <!-- Toolbar Pencarian, Tambah & Status Toko -->
+            <div class="toolbar">
+                <div class="toolbar__left">
+                    <div class="search-box">
+                        <svg class="search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input type="text" class="search-box__input" placeholder="Cari Menu">
+                    </div>
+                    <button type="button" class="btn-add" onclick="document.getElementById('modalTambahMenu').showModal()">+ Menu</button>
+                </div>
+
+                <div class="store-control">
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="switch__slider"></span>
+                    </label>
+                    <span class="store-control__status">Toko Buka</span>
+                    <div class="store-control__time">
+                        <label>Buka <input type="text" value="16.00"></label>
+                        <label>Tutup <input type="text" value="23.00"></label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel Tabel Menu -->
+            <div class="menu-panel">
+                <div class="menu-table">
+                    <div class="menu-table__head">
+                        <span>Gambar</span>
+                        <span>Nama</span>
+                        <span>Harga</span>
+                        <span>Stok</span>
+                        <span>Detail</span>
+                        <span>Aksi</span>
+                    </div>
+
+                    <!-- Baris 1 -->
+                    <div class="menu-table__row">
+                        <img class="menu-table__img" src="../assets/img/mini-pizza.png" alt="Mini Pizza">
+                        <span class="menu-table__name">Mini Pizza</span>
+                        <span class="menu-table__price">Rp15.000</span>
+                        <span class="menu-table__stock">8</span>
+                        <div class="menu-table__detail">
+                            <strong>Mini Pizza</strong>
+                            <p>Komposisi: Tepung, daging, sayuran, saus</p>
+                        </div>
+                        <div class="menu-table__actions">
+                            <button type="button" class="action-btn action-btn--edit" aria-label="Edit Mini Pizza" onclick="document.getElementById('modalUbahMenu1').showModal()">✎</button>
+                            <button type="button" class="action-btn action-btn--delete" aria-label="Hapus Mini Pizza">🗑</button>
+                        </div>
+                    </div>
+
+                    <!-- Baris 2 -->
+                    <div class="menu-table__row">
+                        <img class="menu-table__img" src="../assets/img/jus-alpukat.png" alt="Jus Alpukat">
+                        <span class="menu-table__name">Jus Alpukat</span>
+                        <span class="menu-table__price">Rp8.000</span>
+                        <span class="menu-table__stock">10</span>
+                        <div class="menu-table__detail">
+                            <strong>Jus Alpukat dingin</strong>
+                            <p>Komposisi: Alpukat, gula cair, es batu</p>
+                        </div>
+                        <div class="menu-table__actions">
+                            <button type="button" class="action-btn action-btn--edit" aria-label="Edit Jus Alpukat" onclick="document.getElementById('modalUbahMenu2').showModal()">✎</button>
+                            <button type="button" class="action-btn action-btn--delete" aria-label="Hapus Jus Alpukat">🗑</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal 1: Tambah Menu -->
+    <dialog class="modal" id="modalTambahMenu">
+        <div class="modal__head">
+            <h2 class="modal__title">Tambah Menu</h2>
+            <button type="button" class="modal__close" onclick="bukaKonfirmasi('modalTambahMenu')" aria-label="Tutup">X</button>
+        </div>
+
+        <form class="modal__body">
+            <div class="form-group">
+                <label class="form-label" for="namaMenu">NAMA MENU</label>
+                <input type="text" id="namaMenu" class="form-input">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label" for="hargaMenu">HARGA (RP)</label>
+                    <input type="number" id="hargaMenu" class="form-input">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="stokMenu">STOK</label>
+                    <input type="number" id="stokMenu" class="form-input">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="kategoriMenu">KATEGORI</label>
+                <input type="text" id="kategoriMenu" class="form-input">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="fotoMenu">FOTO</label>
+                <div class="file-upload">
+                    <label for="fotoMenu" class="file-upload__btn">Choose File</label>
+                    <input type="file" id="fotoMenu" accept="image/png, image/jpeg" hidden>
+                    <div class="file-upload__info">
+                        <span>JPG/PNG No file chosen</span>
+                        <small class="file-upload__note">max 10 mb</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="deskripsiMenu">DESKRIPSI</label>
+                <textarea id="deskripsiMenu" class="form-textarea"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="komposisiMenu">KOMPOSISI</label>
+                <textarea id="komposisiMenu" class="form-textarea"></textarea>
+            </div>
+
+            <div class="modal__footer">
+                <button type="button" class="btn-modal btn-modal--cancel" onclick="bukaKonfirmasi('modalTambahMenu')">Batal</button>
+                <button type="submit" class="btn-modal btn-modal--save">Simpan</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Modal: Ubah Menu (Mini Pizza) -->
+    <dialog class="modal" id="modalUbahMenu1">
+        <div class="modal__head">
+            <h2 class="modal__title">Ubah Menu</h2>
+            <button type="button" class="modal__close" onclick="bukaKonfirmasi('modalUbahMenu1')" aria-label="Tutup">X</button>
+        </div>
+
+        <form class="modal__body">
+            <div class="form-group">
+                <label class="form-label" for="ubahNama1">NAMA MENU</label>
+                <input type="text" id="ubahNama1" class="form-input" value="Mini Pizza">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label" for="ubahHarga1">HARGA (RP)</label>
+                    <input type="number" id="ubahHarga1" class="form-input" value="15000">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="ubahStok1">STOK</label>
+                    <input type="number" id="ubahStok1" class="form-input" value="8">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="ubahKategori1">KATEGORI</label>
+                <input type="text" id="ubahKategori1" class="form-input" value="Makanan">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="ubahFoto1">FOTO</label>
+                <div class="file-upload">
+                    <label for="ubahFoto1" class="file-upload__btn">Choose File</label>
+                    <input type="file" id="ubahFoto1" accept="image/png, image/jpeg" hidden>
+                    <div class="file-upload__info">
+                        <span>JPG/PNG mini-pizza.png</span>
+                        <small class="file-upload__note">max 10 mb</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="ubahDeskripsi1">DESKRIPSI</label>
+                <textarea id="ubahDeskripsi1" class="form-textarea">Mini Pizza</textarea>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="ubahKomposisi1">KOMPOSISI</label>
+                <textarea id="ubahKomposisi1" class="form-textarea">Tepung, daging, sayuran, saus</textarea>
+            </div>
+
+            <div class="modal__footer">
+                <button type="button" class="btn-modal btn-modal--cancel" onclick="bukaKonfirmasi('modalUbahMenu1')">Batal</button>
+                <button type="submit" class="btn-modal btn-modal--save">Simpan</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Modal: Ubah Menu (Jus Alpukat) -->
+    <dialog class="modal" id="modalUbahMenu2">
+        <div class="modal__head">
+            <h2 class="modal__title">Ubah Menu</h2>
+            <button type="button" class="modal__close" onclick="bukaKonfirmasi('modalUbahMenu2')" aria-label="Tutup">X</button>
+        </div>
+
+        <form class="modal__body">
+            <div class="form-group">
+                <label class="form-label" for="ubahNama2">NAMA MENU</label>
+                <input type="text" id="ubahNama2" class="form-input" value="Jus Alpukat">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label class="form-label" for="ubahHarga2">HARGA (RP)</label>
+                    <input type="number" id="ubahHarga2" class="form-input" value="8000">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="ubahStok2">STOK</label>
+                    <input type="number" id="ubahStok2" class="form-input" value="10">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="ubahKategori2">KATEGORI</label>
+                <input type="text" id="ubahKategori2" class="form-input" value="Minuman">
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="ubahFoto2">FOTO</label>
+                <div class="file-upload">
+                    <label for="ubahFoto2" class="file-upload__btn">Choose File</label>
+                    <input type="file" id="ubahFoto2" accept="image/png, image/jpeg" hidden>
+                    <div class="file-upload__info">
+                        <span>JPG/PNG jus-alpukat.png</span>
+                        <small class="file-upload__note">max 10 mb</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="ubahDeskripsi2">DESKRIPSI</label>
+                <textarea id="ubahDeskripsi2" class="form-textarea">Jus Alpukat dingin</textarea>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label" for="ubahKomposisi2">KOMPOSISI</label>
+                <textarea id="ubahKomposisi2" class="form-textarea">Alpukat, gula cair, es batu</textarea>
+            </div>
+
+            <div class="modal__footer">
+                <button type="button" class="btn-modal btn-modal--cancel" onclick="bukaKonfirmasi('modalUbahMenu2')">Batal</button>
+                <button type="submit" class="btn-modal btn-modal--save">Simpan</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Modal 2: Konfirmasi Batalkan Perubahan -->
+    <dialog class="confirm-modal" id="modalKonfirmasi">
+        <div class="confirm-modal__head">
+            <h3 class="confirm-modal__title">Batalkan Perubahan?</h3>
+        </div>
+        <div class="confirm-modal__body">
+            <div class="confirm-modal__box">
+                Semua perubahan akan hilang. Tetap ingin keluar?
+            </div>
+            <div class="confirm-modal__actions">
+                <button type="button" class="btn-modal btn-modal--save" onclick="tutupSemuaModal()">Ya</button>
+                <button type="button" class="btn-modal btn-modal--save" onclick="document.getElementById('modalKonfirmasi').close()">Lanjutkan</button>
+            </div>
+        </div>
+    </dialog>
+
+    <script>
+        // Modal yang sedang aktif, dipakai oleh dialog konfirmasi
+        var modalAktif = 'modalTambahMenu';
+        function bukaKonfirmasi(id) {
+            modalAktif = id;
+            document.getElementById('modalKonfirmasi').showModal();
+        }
+        function tutupSemuaModal() {
+            document.getElementById('modalKonfirmasi').close();
+            document.getElementById(modalAktif).close();
+        }
+    </script>
+</body>
+</html>
