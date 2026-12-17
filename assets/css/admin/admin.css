@@ -199,6 +199,56 @@
     width: 54px;
 }
 
+/* Reset dan dasar halaman */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+
+body {
+    font-family: var(--font-utama);
+    color: var(--color-tinta);
+    background: var(--color-krem-latar);
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sapaan */
+.hero {
+    height: 183px;
+    padding: 22px 29px;
+    background: var(--color-merah-tua);
+    color: var(--color-putih);
+    font-size: 20px;
+}
+
+.hero__title {
+    font-weight: 400;
+    font-family: var(--font-judul);
+    font-size: 48px;
+    line-height: 58px;
+}
+
 html,
 body {
     margin: 0;
