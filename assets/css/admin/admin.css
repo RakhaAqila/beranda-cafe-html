@@ -124,7 +124,7 @@
 .main {
     flex: 1;
     min-width: 0;
-    padding-bottom: 32px;
+    padding-bottom: 30px;
 }
 
 .header {
@@ -199,3 +199,9 @@
     width: 54px;
 }
 
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+    overscroll-behavior: none; /* mematikan efek tarik/bounce */
+}
