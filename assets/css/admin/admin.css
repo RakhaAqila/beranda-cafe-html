@@ -255,3 +255,9 @@ body {
     min-height: 100%;
     overscroll-behavior: none; /* mematikan efek tarik/bounce */
 }
+
+@media (max-width: 360px) {
+  :root { --gutter: 12px; }
+  .container { width: 100%; padding-inline: var(--gutter); }
+  .row, .grid { grid-template-columns: 1fr; gap: 12px; }
+}

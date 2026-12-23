@@ -284,9 +284,3 @@
     border-radius: 16px;
     background: var(--color-krem-kartu);
 }
-
-
-/* Layar sempit */
-@media (max-width: 1150px) {
-    .kasir { grid-template-columns: 1fr; }
-}
