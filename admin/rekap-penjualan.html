@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rekap Harian</title>
+    <title>Rekap Penjualan</title>
     <link rel="icon" type="image/png" href="../assets/img/logo-beranda.png">
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@700&family=Sniglet:wght@800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sniglet:wght@800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/css/global.css">
     <link rel="stylesheet" href="../assets/css/admin/style-rekap.css">
     <link rel="stylesheet" href="../assets/css/admin/admin.css">
@@ -18,7 +18,7 @@
                 <li><a class="nav__link" href="beranda.html"><img src="../assets/img/admin/icon-beranda.png" alt="">Beranda</a></li>
                 <li><a class="nav__link" href="kasir.html"><img src="../assets/img/admin/icon-kasir.png" alt="">Kasir</a></li>
                 <li><a class="nav__link" href="manajemen-produk.html"><img src="../assets/img/admin/icon-produk.png" alt="">Manajemen Produk</a></li>
-                <li><a class="nav__link is-active" href="rekap-penjualan.html"><img src="../assets/img/admin/icon-rekap.png" alt="">Rekap Penjualan</a></li>
+                <li><a class="nav__link is-active" href="rekap-penjualan.html" aria-current="page"><img src="../assets/img/admin/icon-rekap.png" alt="">Rekap Penjualan</a></li>
                 <li><a class="nav__link" href="pengaturan.html"><img src="../assets/img/admin/icon-pengaturan.png" alt="">Pengaturan</a></li>
             </ul>
         </nav>
@@ -31,7 +31,6 @@
         </div>
     </aside>
 
-    
     <main class="main">
         <header class="header">
             <span class="open-status">Buka&nbsp; (17.00)</span>
@@ -45,7 +44,6 @@
             <input type="radio" name="periode" id="periodHarian" class="period-radio" checked>
             <input type="radio" name="periode" id="periodBulanan" class="period-radio">
 
-            
             <div class="page-toolbar">
                 <div class="page-head">
                     <h1 class="page-head__title">
@@ -63,134 +61,105 @@
                         <label for="periodHarian" class="period-btn period-btn--harian">Harian</label>
                         <label for="periodBulanan" class="period-btn period-btn--bulanan">Bulanan</label>
                     </div>
-                    <button type="button" class="export-link" commandfor="toastPdf" command="show-popover">Export PDF</button>
-                    <button type="button" class="export-link" commandfor="toastExcel" command="show-popover">Export excel</button>
+                    <button type="button" class="export-link" popovertarget="toastPdf">Export PDF</button>
+                    <button type="button" class="export-link" popovertarget="toastExcel">Export Excel</button>
                 </div>
             </div>
 
             <div class="view-harian">
                 <div class="summary-grid">
                     <div class="summary-card">
-                        <span class="summary-card__label">Pendapatan Hari ini</span>
-                        <strong class="summary-card__value">Rp184.000</strong>
+                        <span class="summary-card__label">Pendapatan Hari Ini</span>
+                        <strong class="summary-card__value">Rp193.000</strong>
                     </div>
                     <div class="summary-card">
                         <span class="summary-card__label">Transaksi</span>
-                        <strong class="summary-card__value">7</strong>
+                        <strong class="summary-card__value">6</strong>
                     </div>
                     <div class="summary-card">
-                        <span class="summary-card__label">Rata-rata per transaksi</span>
-                        <strong class="summary-card__value">Rp30.667</strong>
+                        <span class="summary-card__label">Rata-rata per Transaksi</span>
+                        <strong class="summary-card__value">Rp32.167</strong>
                     </div>
                     <div class="summary-card">
                         <span class="summary-card__label">Menu Terlaris</span>
-                        <strong class="summary-card__value">Jus Mangga (6×)</strong>
+                        <strong class="summary-card__value">Jus Mangga (5×)</strong>
                     </div>
                 </div>
 
-                
                 <div class="report-grid">
                     <div class="report-panel">
-                        <h2 class="report-panel__title">Transaksi hari ini</h2>
+                        <h2 class="report-panel__title">Transaksi Hari Ini</h2>
 
                         <div class="trx-table">
                             <div class="trx-table__head">
-                                <span>Kode</span>
-                                <span>Jam</span>
-                                <span>Pesanan</span>
-                                <span>Metode</span>
-                                <span>Total</span>
-                                <span>Aksi</span>
+                                <span>Kode</span><span>Jam</span><span>Pesanan</span><span>Metode</span><span>Total</span><span>Aksi</span>
                             </div>
-
                             <div class="trx-table__row">
                                 <span class="trx-table__code">TRX-001</span>
-                                <span>09:00</span>
-                                <span>2x Jus mangga, 1x Jus Alpucat</span>
+                                <span>09.00</span>
+                                <span>2x Jus Mangga, 1x Jus Alpukat</span>
                                 <span>Qris</span>
-                                <span class="trx-table__total">Rp40.000</span>
+                                <span class="trx-table__total">Rp32.000</span>
                                 <button type="button" class="btn-detail" commandfor="modalDetailRekap" command="show-modal">Detail</button>
                             </div>
-
                             <div class="trx-table__row">
                                 <span class="trx-table__code">TRX-002</span>
-                                <span>09:15</span>
-                                <span>2x Jus mangga, 1x Jus Alpucat</span>
+                                <span>09.15</span>
+                                <span>2x Nasi Goreng Belanda, 1x Jus Alpukat</span>
                                 <span>Qris</span>
-                                <span class="trx-table__total">Rp40.000</span>
+                                <span class="trx-table__total">Rp44.000</span>
                                 <button type="button" class="btn-detail" commandfor="modalDetailRekap" command="show-modal">Detail</button>
                             </div>
-
                             <div class="trx-table__row">
                                 <span class="trx-table__code">TRX-003</span>
-                                <span>09:30</span>
-                                <span>2x Jus mangga, 1x Jus Alpucat</span>
+                                <span>09.30</span>
+                                <span>2x Strawberry Milk, 1x Donat Almond Coklat</span>
                                 <span>Qris</span>
-                                <span class="trx-table__total">Rp30.000</span>
+                                <span class="trx-table__total">Rp37.000</span>
                                 <button type="button" class="btn-detail" commandfor="modalDetailRekap" command="show-modal">Detail</button>
                             </div>
-
                             <div class="trx-table__row">
                                 <span class="trx-table__code">TRX-004</span>
-                                <span>10:00</span>
-                                <span>2x Jus mangga, 1x Jus Alpucat</span>
-                                <span>Tunai</span>
-                                <span class="trx-table__total">Rp24.000</span>
-                                <button type="button" class="btn-detail" commandfor="modalDetailRekap" command="show-modal">Detail</button>
-                            </div>
-
-                            <div class="trx-table__row">
-                                <span class="trx-table__code">TRX-005</span>
-                                <span>10:15</span>
-                                <span>2x Jus mangga, 1x Jus Alpucat</span>
+                                <span>10.00</span>
+                                <span>1x Nasi Goreng Belanda, 1x Jus Alpukat</span>
                                 <span>Tunai</span>
                                 <span class="trx-table__total">Rp28.000</span>
                                 <button type="button" class="btn-detail" commandfor="modalDetailRekap" command="show-modal">Detail</button>
                             </div>
-
                             <div class="trx-table__row">
-                                <span class="trx-table__code">TRX-006</span>
-                                <span>10:30</span>
-                                <span>2x Jus mangga, 1x Jus Alpucat</span>
+                                <span class="trx-table__code">TRX-005</span>
+                                <span>10.15</span>
+                                <span>2x Jus Mangga, 1x Donat Almond Coklat</span>
                                 <span>Tunai</span>
-                                <span class="trx-table__total">Rp24.000</span>
+                                <span class="trx-table__total">Rp27.000</span>
                                 <button type="button" class="btn-detail" commandfor="modalDetailRekap" command="show-modal">Detail</button>
                             </div>
-
                             <div class="trx-table__row">
                                 <span class="trx-table__code">TRX-006</span>
-                                <span>10:30</span>
-                                <span>2x Jus mangga, 1x Jus Alpucat</span>
+                                <span>10.30</span>
+                                <span>1x Mini Pizza, 1x Jus Mangga</span>
                                 <span>Tunai</span>
-                                <span class="trx-table__total">Rp24.000</span>
+                                <span class="trx-table__total">Rp25.000</span>
                                 <button type="button" class="btn-detail" commandfor="modalDetailRekap" command="show-modal">Detail</button>
                             </div>
                         </div>
                     </div>
 
-                    
                     <aside class="report-panel payment-panel">
                         <h2 class="report-panel__title">Rekap Metode Pembayaran</h2>
-
                         <div class="payment-item">
                             <strong class="payment-item__name">Qris</strong>
-                            <p class="payment-item__meta">Rp110.000 &bull; 3 Transaksi</p>
-                            <div class="progress">
-                                <div class="progress__bar" style="width: 60%;"></div>
-                            </div>
+                            <p class="payment-item__meta">Rp113.000 &bull; 3 Transaksi</p>
+                            <div class="progress"><div class="progress__bar" style="width: 59%;"></div></div>
                         </div>
-
                         <div class="payment-item">
                             <strong class="payment-item__name">Tunai</strong>
-                            <p class="payment-item__meta">Rp74.000 &bull; 3 Transaksi</p>
-                            <div class="progress">
-                                <div class="progress__bar" style="width: 40%;"></div>
-                            </div>
+                            <p class="payment-item__meta">Rp80.000 &bull; 3 Transaksi</p>
+                            <div class="progress"><div class="progress__bar" style="width: 41%;"></div></div>
                         </div>
-
                         <div class="payment-total">
                             <span>Total</span>
-                            <strong>Rp184.000</strong>
+                            <strong>Rp193.000</strong>
                         </div>
                     </aside>
                 </div>
@@ -199,7 +168,7 @@
             <div class="view-bulanan">
                 <div class="summary-grid">
                     <div class="summary-card">
-                        <span class="summary-card__label">Pendapatan Bulan ini</span>
+                        <span class="summary-card__label">Pendapatan Bulan Ini</span>
                         <strong class="summary-card__value">Rp1.250.000</strong>
                     </div>
                     <div class="summary-card">
@@ -207,7 +176,7 @@
                         <strong class="summary-card__value">42</strong>
                     </div>
                     <div class="summary-card">
-                        <span class="summary-card__label">Rata-rata per transaksi</span>
+                        <span class="summary-card__label">Rata-rata per Transaksi</span>
                         <strong class="summary-card__value">Rp29.762</strong>
                     </div>
                     <div class="summary-card">
@@ -216,87 +185,44 @@
                     </div>
                 </div>
 
-                
                 <div class="report-grid">
                     <div class="report-panel">
                         <h2 class="report-panel__title">Penjualan Desember 2026</h2>
 
                         <div class="trx-table trx-table--bulanan">
                             <div class="trx-table__head">
-                                <span>Tanggal</span>
-                                <span>Trx</span>
-                                <span>Menu Terlaris</span>
-                                <span>Qris</span>
-                                <span>Tunai</span>
-                                <span>Total</span>
+                                <span>Tanggal</span><span>Trx</span><span>Menu Terlaris</span><span>Qris</span><span>Tunai</span><span>Total</span>
                             </div>
-
                             <div class="trx-table__row">
-                                <span class="trx-table__code">01 Des</span>
-                                <span>8</span>
-                                <span>Jus Mangga</span>
-                                <span>Rp150.000</span>
-                                <span>Rp95.000</span>
-                                <span class="trx-table__total">Rp245.000</span>
+                                <span class="trx-table__code">01 Des</span><span>8</span><span>Jus Mangga</span><span>Rp150.000</span><span>Rp95.000</span><span class="trx-table__total">Rp245.000</span>
                             </div>
-
                             <div class="trx-table__row">
-                                <span class="trx-table__code">02 Des</span>
-                                <span>6</span>
-                                <span>Jus Alpukat</span>
-                                <span>Rp110.000</span>
-                                <span>Rp70.000</span>
-                                <span class="trx-table__total">Rp180.000</span>
+                                <span class="trx-table__code">02 Des</span><span>6</span><span>Jus Alpukat</span><span>Rp110.000</span><span>Rp70.000</span><span class="trx-table__total">Rp180.000</span>
                             </div>
-
                             <div class="trx-table__row">
-                                <span class="trx-table__code">03 Des</span>
-                                <span>7</span>
-                                <span>Jus Mangga</span>
-                                <span>Rp120.000</span>
-                                <span>Rp64.000</span>
-                                <span class="trx-table__total">Rp184.000</span>
+                                <span class="trx-table__code">03 Des</span><span>7</span><span>Jus Mangga</span><span>Rp120.000</span><span>Rp64.000</span><span class="trx-table__total">Rp184.000</span>
                             </div>
-
                             <div class="trx-table__row">
-                                <span class="trx-table__code">04 Des</span>
-                                <span>9</span>
-                                <span>Mini Pizza</span>
-                                <span>Rp175.000</span>
-                                <span>Rp80.000</span>
-                                <span class="trx-table__total">Rp255.000</span>
+                                <span class="trx-table__code">04 Des</span><span>9</span><span>Mini Pizza</span><span>Rp175.000</span><span>Rp80.000</span><span class="trx-table__total">Rp255.000</span>
                             </div>
-
                             <div class="trx-table__row">
-                                <span class="trx-table__code">05 Des</span>
-                                <span>12</span>
-                                <span>Jus Mangga</span>
-                                <span>Rp240.000</span>
-                                <span>Rp146.000</span>
-                                <span class="trx-table__total">Rp386.000</span>
+                                <span class="trx-table__code">05 Des</span><span>12</span><span>Jus Mangga</span><span>Rp240.000</span><span>Rp146.000</span><span class="trx-table__total">Rp386.000</span>
                             </div>
                         </div>
                     </div>
 
                     <aside class="report-panel payment-panel">
                         <h2 class="report-panel__title">Rekap Metode Pembayaran</h2>
-
                         <div class="payment-item">
                             <strong class="payment-item__name">Qris</strong>
                             <p class="payment-item__meta">Rp795.000 &bull; 26 Transaksi</p>
-                            <div class="progress">
-                                <div class="progress__bar" style="width: 64%;"></div>
-                            </div>
+                            <div class="progress"><div class="progress__bar" style="width: 64%;"></div></div>
                         </div>
-
                         <div class="payment-item">
                             <strong class="payment-item__name">Tunai</strong>
                             <p class="payment-item__meta">Rp455.000 &bull; 16 Transaksi</p>
-                            <div class="progress">
-                                <div class="progress__bar" style="width: 36%;"></div>
-                            </div>
+                            <div class="progress"><div class="progress__bar" style="width: 36%;"></div></div>
                         </div>
-
                         <div class="payment-total">
                             <span>Total</span>
                             <strong>Rp1.250.000</strong>
@@ -307,15 +233,13 @@
         </section>
     </main>
 
-    
     <div id="toastPdf" popover class="toast-notif">Export PDF Berhasil!</div>
     <div id="toastExcel" popover class="toast-notif">Export Excel Berhasil!</div>
-
 
     <dialog class="detail-modal" id="modalDetailRekap">
         <div class="detail-modal__head">
             <div class="detail-modal__title-wrap">
-                <h2 class="detail-modal__code">A-01</h2>
+                <h2 class="detail-modal__code">TRX-001</h2>
                 <span class="badge-lunas">Lunas</span>
             </div>
             <button type="button" class="detail-modal__close" commandfor="modalDetailRekap" command="close" aria-label="Tutup">X</button>
@@ -323,26 +247,11 @@
 
         <div class="detail-modal__section">
             <dl class="detail-list">
-                <div class="detail-list__item">
-                    <dt>Nama</dt>
-                    <dd>Budi</dd>
-                </div>
-                <div class="detail-list__item">
-                    <dt>Masuk</dt>
-                    <dd>17.06</dd>
-                </div>
-                <div class="detail-list__item">
-                    <dt>Tipe</dt>
-                    <dd>Ambil sendiri</dd>
-                </div>
-                <div class="detail-list__item">
-                    <dt>Pembayaran</dt>
-                    <dd>Tunai, bayar nanti di kasir</dd>
-                </div>
-                <div class="detail-list__item">
-                    <dt>Status</dt>
-                    <dd>Lunas</dd>
-                </div>
+                <div class="detail-list__item"><dt>Nama</dt><dd>Budi</dd></div>
+                <div class="detail-list__item"><dt>Masuk</dt><dd>09.00</dd></div>
+                <div class="detail-list__item"><dt>Tipe</dt><dd>Ambil sendiri</dd></div>
+                <div class="detail-list__item"><dt>Pembayaran</dt><dd>Qris</dd></div>
+                <div class="detail-list__item"><dt>Status</dt><dd>Lunas</dd></div>
             </dl>
         </div>
 
@@ -353,12 +262,12 @@
                 <span>Rp20.000</span>
             </div>
             <div class="detail-order__row">
-                <span>1x Jus Alpucat</span>
-                <span>Rp5.000</span>
+                <span>1x Jus Alpukat</span>
+                <span>Rp12.000</span>
             </div>
             <div class="detail-order__total">
                 <span>Total</span>
-                <strong>Rp18.000</strong>
+                <strong>Rp32.000</strong>
             </div>
         </div>
     </dialog>

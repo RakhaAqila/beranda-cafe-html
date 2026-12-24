@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pengaturan Beranda Cafe</title>
   <link rel="icon" type="image/png" href="../assets/img/logo-beranda.png">
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@700&family=Sniglet:wght@800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sniglet:wght@800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/global.css">
   <link rel="stylesheet" href="../assets/css/admin/admin.css">
   <link rel="stylesheet" href="../assets/css/admin/style-beranda.css">
@@ -13,7 +13,6 @@
 </head>
 
 <body>
-
   <aside class="sidebar">
     <img class="sidebar__logo" src="../assets/img/admin/logo-beranda.png" alt="Beranda Cafe">
     <nav aria-label="Menu utama">
@@ -22,7 +21,7 @@
         <li><a class="nav__link" href="kasir.html"><img src="../assets/img/admin/icon-kasir.png" alt="">Kasir</a></li>
         <li><a class="nav__link" href="manajemen-produk.html"><img src="../assets/img/admin/icon-produk.png" alt="">Manajemen Produk</a></li>
         <li><a class="nav__link" href="rekap-penjualan.html"><img src="../assets/img/admin/icon-rekap.png" alt="">Rekap Penjualan</a></li>
-        <li><a class="nav__link is-active" href="#"><img src="../assets/img/admin/icon-pengaturan.png" alt="">Pengaturan</a></li>
+        <li><a class="nav__link is-active" href="pengaturan.html" aria-current="page"><img src="../assets/img/admin/icon-pengaturan.png" alt="">Pengaturan</a></li>
       </ul>
     </nav>
 
@@ -35,7 +34,6 @@
   </aside>
 
   <main class="main">
-
     <header class="header">
       <span class="open-status">Buka&nbsp; (17.00)</span>
       <button type="button" class="user">
@@ -44,7 +42,6 @@
       </button>
     </header>
 
-  
     <section class="judul-halaman">
       <div class="judul-halaman__teks">
         <h1 class="judul-halaman__title">Pengaturan Sistem</h1>
@@ -56,9 +53,7 @@
       </div>
     </section>
 
-  
     <section class="pengaturan">
-
       <nav class="menu-pengaturan" aria-label="Menu pengaturan">
         <button type="button" class="menu-pengaturan__item is-active">
           <img src="../assets/img/admin/icon-akun.png" alt="">Akun
@@ -80,15 +75,12 @@
         </button>
       </nav>
 
-    
       <form class="profil" id="form-profil">
-
         <header class="profil__head">
           <h2 class="profil__title">Informasi Profil</h2>
           <p class="profil__desc">Konfigurasi data identitas pengguna dan informasi kontak utama.</p>
         </header>
 
-        
         <div class="profil__bagian profil__bagian--foto">
           <h3 class="profil__subjudul">Foto Profil</h3>
           <div class="foto">
@@ -104,21 +96,20 @@
           </div>
         </div>
 
-        
         <div class="profil__bagian">
           <h3 class="profil__subjudul">Informasi Organisasi</h3>
           <div class="form-grid">
             <div class="field">
               <label for="nama-bisnis">Nama Bisnis</label>
-              <input class="field__input" type="text" id="nama-bisnis" name="nama-bisnis" value="Beranda Cafe">
+              <input class="field__input" type="text" id="nama-bisnis" name="nama-bisnis" value="Beranda Cafe" required>
             </div>
             <div class="field">
               <label for="email">Alamat Email</label>
-              <input class="field__input" type="email" id="email" name="email" value="berandacafe_unj@gmail.com">
+              <input class="field__input" type="email" id="email" name="email" value="berandacafe_unj@gmail.com" required>
             </div>
             <div class="field">
               <label for="kontak">Kontak</label>
-              <input class="field__input" type="tel" id="kontak" name="kontak" value="0812-3456-7890">
+              <input class="field__input" type="tel" id="kontak" name="kontak" value="0812-3456-7890" required>
             </div>
           </div>
         </div>
@@ -148,10 +139,8 @@
             </div>
           </div>
         </div>
-
       </form>
     </section>
-
   </main>
 </body>
 </html>
