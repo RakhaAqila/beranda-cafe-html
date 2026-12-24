@@ -7,11 +7,11 @@
     <link rel="icon" type="image/png" href="../assets/img/logo-beranda.png">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@700&family=Sniglet:wght@800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/css/global.css">
-    <link rel="stylesheet" href="../assets/css/admin/admin.css">
     <link rel="stylesheet" href="../assets/css/admin/style-manajemen-produk.css">
+    <link rel="stylesheet" href="../assets/css/admin/admin.css">
 </head>
 <body>
-    <!-- Sidebar -->
+
     <aside class="sidebar">
         <img class="sidebar__logo" src="../assets/img/admin/logo-beranda.png" alt="Beranda Cafe">
         <nav aria-label="Menu utama">
@@ -32,7 +32,7 @@
         </div>
     </aside>
 
-    <!-- Konten Utama -->
+
     <main class="main">
         <header class="header">
             <span class="open-status">Buka&nbsp; (16.00)</span>
@@ -48,7 +48,7 @@
                 <p class="page-head__subtitle">Tambah, ubah, dan hapus menu. Klik indikator Buka/Tutup di kiri atas untuk ubah status toko.</p>
             </div>
 
-            <!-- Toolbar Pencarian, Tambah & Status Toko -->
+            
             <div class="toolbar">
                 <div class="toolbar__left">
                     <div class="search-box">
@@ -74,7 +74,7 @@
                 </div>
             </div>
 
-            <!-- Panel Tabel Menu -->
+        
             <div class="menu-panel">
                 <div class="menu-table">
                     <div class="menu-table__head">
@@ -86,7 +86,7 @@
                         <span>Aksi</span>
                     </div>
 
-                    <!-- Baris 1 -->
+                   
                     <div class="menu-table__row">
                         <img class="menu-table__img" src="../assets/img/mini-pizza.png" alt="Mini Pizza">
                         <span class="menu-table__name">Mini Pizza</span>
@@ -102,7 +102,7 @@
                         </div>
                     </div>
 
-                    <!-- Baris 2 -->
+                    
                     <div class="menu-table__row">
                         <img class="menu-table__img" src="../assets/img/jus-alpukat.png" alt="Jus Alpukat">
                         <span class="menu-table__name">Jus Alpukat</span>
@@ -122,7 +122,7 @@
         </section>
     </main>
 
-    <!-- Modal 1: Tambah Menu -->
+   
     <dialog class="modal" id="modalTambahMenu">
         <div class="modal__head">
             <h2 class="modal__title">Tambah Menu</h2>
@@ -180,7 +180,7 @@
         </form>
     </dialog>
 
-    <!-- Modal: Ubah Menu (Mini Pizza) -->
+   
     <dialog class="modal" id="modalUbahMenu1">
         <div class="modal__head">
             <h2 class="modal__title">Ubah Menu</h2>
@@ -238,7 +238,7 @@
         </form>
     </dialog>
 
-    <!-- Modal: Ubah Menu (Jus Alpukat) -->
+   
     <dialog class="modal" id="modalUbahMenu2">
         <div class="modal__head">
             <h2 class="modal__title">Ubah Menu</h2>
@@ -296,7 +296,7 @@
         </form>
     </dialog>
 
-    <!-- Modal 2: Konfirmasi Batalkan Perubahan -->
+   
     <dialog class="confirm-modal" id="modalKonfirmasi">
         <div class="confirm-modal__head">
             <h3 class="confirm-modal__title">Batalkan Perubahan?</h3>
@@ -313,7 +313,6 @@
     </dialog>
 
     <script>
-        // Modal yang sedang aktif, dipakai oleh dialog konfirmasi
         var modalAktif = 'modalTambahMenu';
         function bukaKonfirmasi(id) {
             modalAktif = id;
