@@ -7,11 +7,10 @@
     <link rel="icon" type="image/png" href="../assets/img/logo-beranda.png">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@700&family=Sniglet:wght@800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/css/global.css">
-    <link rel="stylesheet" href="../assets/css/admin/admin.css">
     <link rel="stylesheet" href="../assets/css/admin/style-rekap.css">
+    <link rel="stylesheet" href="../assets/css/admin/admin.css">
 </head>
 <body>
-    <!-- Sidebar -->
     <aside class="sidebar">
         <img class="sidebar__logo" src="../assets/img/admin/logo-beranda.png" alt="Beranda Cafe">
         <nav aria-label="Menu utama">
@@ -32,7 +31,7 @@
         </div>
     </aside>
 
-    <!-- Konten Utama -->
+    
     <main class="main">
         <header class="header">
             <span class="open-status">Buka&nbsp; (17.00)</span>
@@ -43,11 +42,10 @@
         </header>
 
         <section class="content">
-            <!-- Pilihan periode (radio tersembunyi, tanpa JS) -->
             <input type="radio" name="periode" id="periodHarian" class="period-radio" checked>
             <input type="radio" name="periode" id="periodBulanan" class="period-radio">
 
-            <!-- Header Halaman & Filter / Export -->
+            
             <div class="page-toolbar">
                 <div class="page-head">
                     <h1 class="page-head__title">
@@ -71,7 +69,6 @@
             </div>
 
             <div class="view-harian">
-                <!-- 4 Kartu Ringkasan -->
                 <div class="summary-grid">
                     <div class="summary-card">
                         <span class="summary-card__label">Pendapatan Hari ini</span>
@@ -91,9 +88,8 @@
                     </div>
                 </div>
 
-                <!-- Grid Bawah: Tabel Transaksi & Rekap Metode Pembayaran -->
+                
                 <div class="report-grid">
-                    <!-- Kolom Kiri: Transaksi Hari Ini -->
                     <div class="report-panel">
                         <h2 class="report-panel__title">Transaksi hari ini</h2>
 
@@ -172,7 +168,7 @@
                         </div>
                     </div>
 
-                    <!-- Kolom Kanan: Rekap Metode Pembayaran -->
+                    
                     <aside class="report-panel payment-panel">
                         <h2 class="report-panel__title">Rekap Metode Pembayaran</h2>
 
@@ -201,7 +197,6 @@
             </div>
 
             <div class="view-bulanan">
-                <!-- 4 Kartu Ringkasan -->
                 <div class="summary-grid">
                     <div class="summary-card">
                         <span class="summary-card__label">Pendapatan Bulan ini</span>
@@ -221,9 +216,8 @@
                     </div>
                 </div>
 
-                <!-- Grid Bawah: Tabel Transaksi & Rekap Metode Pembayaran -->
+                
                 <div class="report-grid">
-                    <!-- Kolom Kiri: Transaksi Hari Ini -->
                     <div class="report-panel">
                         <h2 class="report-panel__title">Penjualan Desember 2026</h2>
 
@@ -284,7 +278,6 @@
                         </div>
                     </div>
 
-                    <!-- Kolom Kanan: Rekap Metode Pembayaran -->
                     <aside class="report-panel payment-panel">
                         <h2 class="report-panel__title">Rekap Metode Pembayaran</h2>
 
@@ -314,11 +307,11 @@
         </section>
     </main>
 
-    <!-- Notif PDF & Excel (HTML Popover API tanpa JS) -->
+    
     <div id="toastPdf" popover class="toast-notif">Export PDF Berhasil!</div>
     <div id="toastExcel" popover class="toast-notif">Export Excel Berhasil!</div>
 
-    <!-- Modal Detail Rekapan -->
+
     <dialog class="detail-modal" id="modalDetailRekap">
         <div class="detail-modal__head">
             <div class="detail-modal__title-wrap">
