@@ -1,4 +1,3 @@
-/* Reset dan dasar halaman */
 * {
     margin: 0;
     padding: 0;
@@ -32,8 +31,6 @@ body {
     min-height: 100vh;
 }
 
-
-/* Sidebar */
 .sidebar {
     width: 300px;
     flex-shrink: 0;
@@ -84,8 +81,6 @@ body {
     background: var(--color-utama-gelap);
 }
 
-
-/* Kotak bantuan */
 .help {
     position: relative;
     margin-top: auto;
@@ -126,8 +121,6 @@ body {
     box-shadow: var(--bayangan-tombol);
 }
 
-
-/* Main & Header */
 .main {
     flex: 1;
     min-width: 0;
@@ -208,8 +201,6 @@ body {
     width: 54px;
 }
 
-
-/* Konten Rekap Harian */
 .content {
     flex: 1;
     padding: 8px 24px 0;
@@ -276,8 +267,6 @@ body {
     font-weight: 700;
 }
 
-
-/* 4 Kartu Ringkasan */
 .summary-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -305,8 +294,6 @@ body {
     line-height: 1.2;
 }
 
-
-/* Grid Bawah */
 .report-grid {
     flex: 1;
     display: grid;
@@ -327,8 +314,6 @@ body {
     margin-bottom: 14px;
 }
 
-
-/* Tabel Transaksi */
 .trx-table__head,
 .trx-table__row {
     display: grid;
@@ -370,8 +355,6 @@ body {
     font-weight: 700;
 }
 
-
-/* Rekap Metode Pembayaran */
 .payment-item {
     margin-bottom: 22px;
 }
@@ -412,8 +395,6 @@ body {
     font-weight: 800;
 }
 
-
-/* Notif Toast (Export PDF / Excel) */
 .toast-notif {
     position: fixed;
     top: 24px;
@@ -431,8 +412,6 @@ body {
     box-shadow: 0 8px 24px rgba(42, 20, 16, .18);
 }
 
-
-/* Modal Detail Rekapan */
 .detail-modal {
     width: min(640px, calc(100vw - 32px));
     margin: auto;
@@ -542,13 +521,12 @@ body {
     font-size: 16px;
     font-weight: 800;
 }
-/* Tabel rekap bulanan: 6 kolom tanpa tombol aksi */
+
 .trx-table--bulanan .trx-table__head,
 .trx-table--bulanan .trx-table__row {
     grid-template-columns: 62px 36px 1.3fr 86px 86px 92px;
 }
 
-/* Toggle Harian / Bulanan tanpa JS (radio + :has) */
 .period-radio {
     display: none;
 }
@@ -577,50 +555,4 @@ body {
     border-color: var(--color-merah-tombol);
     background: var(--color-merah-tombol);
     color: var(--color-putih);
-}
-
-@media (max-width: 768px) {
-  .content { padding: 12px; }
-  .page-toolbar { flex-direction: column; align-items: stretch; gap: 10px; margin-bottom: 12px; }
-  .page-head__title { font-size: 18px; }
-  .page-head__subtitle { font-size: 12px; }
-  .report-actions { flex-wrap: wrap; gap: 10px; }
-  .period-btn { min-width: 72px; height: 30px; padding: 0 10px; font-size: 12px; }
-  .export-link { font-size: 12px; }
-
-  .summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
-  .summary-card { padding: 10px; border-radius: 14px; }
-  .summary-card__label { margin-bottom: 4px; font-size: 11px; }
-  .summary-card__value { font-size: 16px; }
-
-  .report-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-  .report-panel { min-width: 0; padding: 12px 8px; border-radius: 18px; }
-  .report-panel__title { font-size: 15px; }
-
-  .trx-table { overflow-x: auto; }
-  .trx-table__head,
-  .trx-table__row {
-    grid-template-columns: 60px 38px 150px 44px 70px 62px;
-    min-width: 500px;
-    gap: 8px;
-    padding: 8px 10px;
-    font-size: 11px;
-  }
-  .trx-table--bulanan .trx-table__head,
-  .trx-table--bulanan .trx-table__row {
-    grid-template-columns: 52px 30px 90px 70px 70px 74px;
-    min-width: 460px;
-  }
-  .btn-detail { height: 26px; padding: 0 8px; font-size: 11px; }
-
-  .payment-item { margin-bottom: 14px; }
-  .payment-item__name { font-size: 14px; }
-  .payment-item__meta { font-size: 12px; }
-  .progress { height: 10px; }
-  .payment-total { font-size: 14px; }
-
-  .detail-modal { max-height: calc(100vh - 24px); overflow-y: auto; }
-  .detail-modal__head, .detail-modal__section { padding-left: 14px; padding-right: 14px; }
-  .detail-list__item { padding: 8px 0; font-size: 12px; }
-  .detail-order__row { font-size: 12px; }
 }
