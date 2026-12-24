@@ -1,6 +1,3 @@
-/* Khusus halaman Kasir. Reset, sidebar, header, panel, antrian: dari style-beranda.css */
-
-/* Layout */
 .kasir {
     margin-top: 20px;
     align-items: start;
@@ -22,7 +19,6 @@
     gap: 12px;
 }
 
-/* Tombol (bentuk sama dengan .btn di Beranda, ukuran lebih besar) */
 .tombol {
     min-height: 48px;
     padding: 0 18px;
@@ -40,7 +36,6 @@
     color: var(--color-tinta);
 }
 
-/* Pencarian dan kategori */
 .cari {
     width: 100%;
     height: 48px;
@@ -144,7 +139,6 @@
     opacity: .6;
 }
 
-/* Pesanan */
 .pesanan {
     display: flex;
     flex-direction: column;
@@ -179,7 +173,6 @@
     font-weight: 800;
 }
 
-/* Popup pembayaran (gaya sama dengan popup detail pesanan) */
 .modal,
 .konfirmasi {
     margin: auto;
@@ -263,7 +256,6 @@
     font-weight: 700;
 }
 
-/* Konfirmasi batal */
 .konfirmasi {
     width: min(420px, calc(100vw - 32px));
     padding: 10px;
