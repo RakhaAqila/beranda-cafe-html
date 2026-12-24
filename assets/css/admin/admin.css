@@ -20,7 +20,6 @@
     --bayangan-tombol: 0 3px 5px rgba(50, 5, 0, .4);
 }
 
-/* Sidebar */
 .sidebar {
     width: 300px;
     flex-shrink: 0;
@@ -77,8 +76,6 @@
     background: var(--color-utama-gelap);
 }
 
-
-/* Kotak bantuan */
 .help {
     position: relative;
     margin-top: auto;
@@ -119,8 +116,6 @@
     box-shadow: var(--bayangan-tombol);
 }
 
-
-/* Header */
 .main {
     flex: 1;
     min-width: 0;
@@ -199,7 +194,6 @@
     width: 54px;
 }
 
-/* Reset dan dasar halaman */
 * {
     margin: 0;
     padding: 0;
@@ -233,7 +227,6 @@ body {
     min-height: 100vh;
 }
 
-/* Sapaan */
 .hero {
     height: 183px;
     padding: 22px 29px;
@@ -253,11 +246,5 @@ html,
 body {
     margin: 0;
     min-height: 100%;
-    overscroll-behavior: none; /* mematikan efek tarik/bounce */
-}
-
-@media (max-width: 360px) {
-  :root { --gutter: 12px; }
-  .container { width: 100%; padding-inline: var(--gutter); }
-  .row, .grid { grid-template-columns: 1fr; gap: 12px; }
+    overscroll-behavior: none;
 }
