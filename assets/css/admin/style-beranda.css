@@ -1,5 +1,3 @@
-
-/* Ringkasan */
 .stats {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -43,7 +41,6 @@
 }
 
 
-/* Panel */
 .panels {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -136,7 +133,6 @@
 }
 
 
-/* Popup antrian */
 .drawer-state {
     position: fixed;
     opacity: 0;
@@ -284,7 +280,6 @@
     }
 }
 
-/* Popup detail pesanan */
 .detail {
     width: min(706px, calc(100vw - 32px));
     max-height: calc(100vh - 32px);
