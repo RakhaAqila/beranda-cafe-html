@@ -578,3 +578,49 @@ body {
     background: var(--color-merah-tombol);
     color: var(--color-putih);
 }
+
+@media (max-width: 768px) {
+  .content { padding: 12px; }
+  .page-toolbar { flex-direction: column; align-items: stretch; gap: 10px; margin-bottom: 12px; }
+  .page-head__title { font-size: 18px; }
+  .page-head__subtitle { font-size: 12px; }
+  .report-actions { flex-wrap: wrap; gap: 10px; }
+  .period-btn { min-width: 72px; height: 30px; padding: 0 10px; font-size: 12px; }
+  .export-link { font-size: 12px; }
+
+  .summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
+  .summary-card { padding: 10px; border-radius: 14px; }
+  .summary-card__label { margin-bottom: 4px; font-size: 11px; }
+  .summary-card__value { font-size: 16px; }
+
+  .report-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .report-panel { min-width: 0; padding: 12px 8px; border-radius: 18px; }
+  .report-panel__title { font-size: 15px; }
+
+  .trx-table { overflow-x: auto; }
+  .trx-table__head,
+  .trx-table__row {
+    grid-template-columns: 60px 38px 150px 44px 70px 62px;
+    min-width: 500px;
+    gap: 8px;
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+  .trx-table--bulanan .trx-table__head,
+  .trx-table--bulanan .trx-table__row {
+    grid-template-columns: 52px 30px 90px 70px 70px 74px;
+    min-width: 460px;
+  }
+  .btn-detail { height: 26px; padding: 0 8px; font-size: 11px; }
+
+  .payment-item { margin-bottom: 14px; }
+  .payment-item__name { font-size: 14px; }
+  .payment-item__meta { font-size: 12px; }
+  .progress { height: 10px; }
+  .payment-total { font-size: 14px; }
+
+  .detail-modal { max-height: calc(100vh - 24px); overflow-y: auto; }
+  .detail-modal__head, .detail-modal__section { padding-left: 14px; padding-right: 14px; }
+  .detail-list__item { padding: 8px 0; font-size: 12px; }
+  .detail-order__row { font-size: 12px; }
+}
