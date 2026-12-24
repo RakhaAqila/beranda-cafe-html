@@ -1,7 +1,3 @@
-/* Khusus halaman Pengaturan. Reset, sidebar, header: dari style-beranda.css */
-/* Ukuran diambil dari desain (frame 1142px lebar, sidebar 238px) */
-
-/* ===== Judul halaman + tombol ===== */
 .judul-halaman {
     display: flex;
     justify-content: space-between;
@@ -41,7 +37,6 @@
 .judul-halaman__aksi .tombol--utama { width: 88px; }
 .judul-halaman__aksi .tombol--garis { width: 81px; }
 
-/* ===== Tombol (bentuk sama dengan halaman Kasir) ===== */
 .tombol {
     height: 37px;
     padding: 0 20px;
@@ -72,7 +67,6 @@
     font-weight: 800;
 }
 
-/* ===== Kartu pengaturan: menu kiri + isi kanan ===== */
 .pengaturan {
     display: grid;
     grid-template-columns: 198px minmax(0, 1fr);
@@ -84,7 +78,6 @@
     color: var(--color-tinta);
 }
 
-/* ===== Menu kiri ===== */
 .menu-pengaturan {
     --color-menu-aktif: #a0392b;
     display: flex;
@@ -125,7 +118,6 @@
     filter: brightness(0) invert(1);
 }
 
-/* ===== Isi kanan (garis pemisah vertikal di kiri) ===== */
 .profil {
     container-type: inline-size;
     padding-left: 20px;
@@ -168,7 +160,6 @@
     line-height: 1.2;
 }
 
-/* ===== Foto profil: avatar | nama | tombol ===== */
 .foto {
     display: grid;
     grid-template-columns: auto auto auto;
@@ -203,7 +194,6 @@
     margin-top: 18px;
 }
 
-/* ===== Form ===== */
 .form-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -240,7 +230,6 @@
     border-color: var(--color-tinta);
 }
 
-/* Panah dropdown */
 select.field__input {
     appearance: none;
     padding-right: 34px;
@@ -250,9 +239,6 @@ select.field__input {
     cursor: pointer;
 }
 
-/* ===== Responsif ===== */
-
-/* Kalau area isi kanan sempit: tombol foto turun, form jadi 1 kolom */
 @container (max-width: 420px) {
     .foto {
         grid-template-columns: auto 1fr;
